@@ -2,3051 +2,327 @@
   "nfl": [
     {
       "sport": "NFL",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "week": 12,
-      "away_team": "Las Vegas Raiders",
-      "home_team": "Cleveland Browns",
-      "predicted_spread": 7.59,
-      "predicted_winner": "Cleveland Browns",
-      "confidence_score": 0.712,
-      "is_high_confidence": 1,
-      "vegas_spread": -6.0,
-      "model_market_divergence": 13.59,
-      "market_movement": 12.0,
-      "game_time": "01:20 AM",
-      "shap_explanation": {
-        "shap_values": [
-          0.2078575927286646,
-          0.2670290803813953,
-          0.24989785770595907,
-          -0.5132687964559431,
-          -0.053392799702578486,
-          0.07906068586937977,
-          0.8012866861007989,
-          -0.11086997651486186,
-          0.33781576583366074,
-          0.0,
-          0.03513744580837965,
-          0.151668949700221,
-          0.33695296257776675,
-          0.13614334440748113,
-          0.04281578965305812,
-          0.0045594462211090555,
-          -0.07198765569792429,
-          -0.13699197538863955,
-          0.587206063959243,
-          -0.23410966922722884,
-          -0.016033533436303742,
-          0.04041586222701369,
-          -0.019824125958293734,
-          0.020071524332547597,
-          -0.008442621889368809,
-          -0.00720425633971061,
-          -0.015901676994779734,
-          -0.855720537090494,
-          0.29234173536471375,
-          0.10049282143374767,
-          -0.258600723795044,
-          0.09073697030780573,
-          -0.10116475498108468,
-          0.08907257751099333,
-          0.04877613055471684,
-          -0.04573922998861604,
-          -0.018509933813696478,
-          -0.2366903523696703,
-          -0.04688690687942881,
-          -0.0011586792600610351,
-          -0.06961007638583397,
-          -0.19845215656854606,
-          0.16943582271659466,
-          -0.5581734498256646,
-          -0.06603744650151425,
-          0.5008095556861406,
-          -0.2710519296210711,
-          0.18371569868849918,
-          0.0891220907359616,
-          -0.012719810509588569,
-          0.06010556527380814,
-          0.00019906140282273553,
-          0.08785687170506996,
-          0.017618429616926043,
-          0.03725296334529844,
-          -0.3084970032240527,
-          -0.22048270872555575,
-          -0.22109950147858778,
-          -0.008682043451990466,
-          0.006023470470609027,
-          0.18190315376422134,
-          -0.03493979496378387,
-          -0.027320698107587874,
-          -0.13255892268456002,
-          0.9227977275117456,
-          -0.0663708912476524,
-          -0.006508576019634802,
-          -0.00015995572415704372,
-          0.03543964903318255,
-          -0.37845398674039055,
-          -0.5749829987207769,
-          0.3859155144131833,
-          -0.3156434081005168,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": 0.2078575927286646,
-            "importance": 0.2078575927286646
-          },
-          "away_avg_points_L5": {
-            "shap_value": 0.2670290803813953,
-            "importance": 0.2670290803813953
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": 0.24989785770595907,
-            "importance": 0.24989785770595907
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": -0.5132687964559431,
-            "importance": 0.5132687964559431
-          },
-          "home_win_rate_L5": {
-            "shap_value": -0.053392799702578486,
-            "importance": 0.053392799702578486
-          },
-          "away_win_rate_L5": {
-            "shap_value": 0.07906068586937977,
-            "importance": 0.07906068586937977
-          },
-          "home_diff_trend": {
-            "shap_value": 0.8012866861007989,
-            "importance": 0.8012866861007989
-          },
-          "away_diff_trend": {
-            "shap_value": -0.11086997651486186,
-            "importance": 0.11086997651486186
-          },
-          "point_spread_estimate": {
-            "shap_value": 0.33781576583366074,
-            "importance": 0.33781576583366074
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": 0.03513744580837965,
-            "importance": 0.03513744580837965
-          },
-          "week": {
-            "shap_value": 0.151668949700221,
-            "importance": 0.151668949700221
-          },
-          "is_division_game": {
-            "shap_value": 0.33695296257776675,
-            "importance": 0.33695296257776675
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.13614334440748113,
-            "importance": 0.13614334440748113
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": 0.04281578965305812,
-            "importance": 0.04281578965305812
-          },
-          "home_momentum": {
-            "shap_value": 0.0045594462211090555,
-            "importance": 0.0045594462211090555
-          },
-          "away_momentum": {
-            "shap_value": -0.07198765569792429,
-            "importance": 0.07198765569792429
-          },
-          "momentum_advantage": {
-            "shap_value": -0.13699197538863955,
-            "importance": 0.13699197538863955
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.587206063959243,
-            "importance": 0.587206063959243
-          },
-          "away_opponent_strength": {
-            "shap_value": -0.23410966922722884,
-            "importance": 0.23410966922722884
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.016033533436303742,
-            "importance": 0.016033533436303742
-          },
-          "week_normalized": {
-            "shap_value": 0.04041586222701369,
-            "importance": 0.04041586222701369
-          },
-          "is_early_season": {
-            "shap_value": -0.019824125958293734,
-            "importance": 0.019824125958293734
-          },
-          "is_mid_season": {
-            "shap_value": 0.020071524332547597,
-            "importance": 0.020071524332547597
-          },
-          "is_late_season": {
-            "shap_value": -0.008442621889368809,
-            "importance": 0.008442621889368809
-          },
-          "h2h_home_win_rate": {
-            "shap_value": -0.00720425633971061,
-            "importance": 0.00720425633971061
-          },
-          "h2h_games_played": {
-            "shap_value": -0.015901676994779734,
-            "importance": 0.015901676994779734
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.855720537090494,
-            "importance": 0.855720537090494
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.29234173536471375,
-            "importance": 0.29234173536471375
-          },
-          "consistency_advantage": {
-            "shap_value": 0.10049282143374767,
-            "importance": 0.10049282143374767
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.258600723795044,
-            "importance": 0.258600723795044
-          },
-          "away_scoring_trend": {
-            "shap_value": 0.09073697030780573,
-            "importance": 0.09073697030780573
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.10116475498108468,
-            "importance": 0.10116475498108468
-          },
-          "home_yards_per_play": {
-            "shap_value": 0.08907257751099333,
-            "importance": 0.08907257751099333
-          },
-          "away_yards_per_play": {
-            "shap_value": 0.04877613055471684,
-            "importance": 0.04877613055471684
-          },
-          "home_explosive_rate": {
-            "shap_value": -0.04573922998861604,
-            "importance": 0.04573922998861604
-          },
-          "away_explosive_rate": {
-            "shap_value": -0.018509933813696478,
-            "importance": 0.018509933813696478
-          },
-          "home_third_down_success": {
-            "shap_value": -0.2366903523696703,
-            "importance": 0.2366903523696703
-          },
-          "away_third_down_success": {
-            "shap_value": -0.04688690687942881,
-            "importance": 0.04688690687942881
-          },
-          "home_red_zone_td": {
-            "shap_value": -0.0011586792600610351,
-            "importance": 0.0011586792600610351
-          },
-          "away_red_zone_td": {
-            "shap_value": -0.06961007638583397,
-            "importance": 0.06961007638583397
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.19845215656854606,
-            "importance": 0.19845215656854606
-          },
-          "home_team_tier": {
-            "shap_value": 0.16943582271659466,
-            "importance": 0.16943582271659466
-          },
-          "away_team_tier": {
-            "shap_value": -0.5581734498256646,
-            "importance": 0.5581734498256646
-          },
-          "tier_matchup": {
-            "shap_value": -0.06603744650151425,
-            "importance": 0.06603744650151425
-          },
-          "home_form_pca1": {
-            "shap_value": 0.5008095556861406,
-            "importance": 0.5008095556861406
-          },
-          "home_form_pca2": {
-            "shap_value": -0.2710519296210711,
-            "importance": 0.2710519296210711
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.18371569868849918,
-            "importance": 0.18371569868849918
-          },
-          "away_travel_miles_21d": {
-            "shap_value": 0.0891220907359616,
-            "importance": 0.0891220907359616
-          },
-          "home_back_to_back_away": {
-            "shap_value": -0.012719810509588569,
-            "importance": 0.012719810509588569
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.06010556527380814,
-            "importance": 0.06010556527380814
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.00019906140282273553,
-            "importance": 0.00019906140282273553
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.08785687170506996,
-            "importance": 0.08785687170506996
-          },
-          "travel_advantage": {
-            "shap_value": 0.017618429616926043,
-            "importance": 0.017618429616926043
-          },
-          "home_qb_continuity": {
-            "shap_value": 0.03725296334529844,
-            "importance": 0.03725296334529844
-          },
-          "away_qb_continuity": {
-            "shap_value": -0.3084970032240527,
-            "importance": 0.3084970032240527
-          },
-          "home_ol_continuity": {
-            "shap_value": -0.22048270872555575,
-            "importance": 0.22048270872555575
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.22109950147858778,
-            "importance": 0.22109950147858778
-          },
-          "home_qb_change_flag": {
-            "shap_value": -0.008682043451990466,
-            "importance": 0.008682043451990466
-          },
-          "away_qb_change_flag": {
-            "shap_value": 0.006023470470609027,
-            "importance": 0.006023470470609027
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.18190315376422134,
-            "importance": 0.18190315376422134
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": -0.03493979496378387,
-            "importance": 0.03493979496378387
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": -0.027320698107587874,
-            "importance": 0.027320698107587874
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.13255892268456002,
-            "importance": 0.13255892268456002
-          },
-          "home_coach_aggression": {
-            "shap_value": 0.9227977275117456,
-            "importance": 0.9227977275117456
-          },
-          "away_coach_aggression": {
-            "shap_value": -0.0663708912476524,
-            "importance": 0.0663708912476524
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": -0.00015995572415704372,
-            "importance": 0.00015995572415704372
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.03543964903318255,
-            "importance": 0.03543964903318255
-          },
-          "market_movement_units": {
-            "shap_value": -0.37845398674039055,
-            "importance": 0.37845398674039055
-          },
-          "market_closing_line": {
-            "shap_value": -0.5749829987207769,
-            "importance": 0.5749829987207769
-          },
-          "model_market_divergence": {
-            "shap_value": 0.3859155144131833,
-            "importance": 0.3859155144131833
-          },
-          "prediction_confidence": {
-            "shap_value": -0.3156434081005168,
-            "importance": 0.3156434081005168
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 0.9227977275117456,
-            "importance": 0.9227977275117456,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.855720537090494,
-            "importance": 0.855720537090494,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_diff_trend",
-            "shap_value": 0.8012866861007989,
-            "importance": 0.8012866861007989,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.587206063959243,
-            "importance": 0.587206063959243,
-            "direction": "increases"
-          },
-          {
-            "feature": "market_closing_line",
-            "shap_value": -0.5749829987207769,
-            "importance": 0.5749829987207769,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_team_tier",
-            "shap_value": -0.5581734498256646,
-            "importance": 0.5581734498256646,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_avg_allowed_L5",
-            "shap_value": -0.5132687964559431,
-            "importance": 0.5132687964559431,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_form_pca1",
-            "shap_value": 0.5008095556861406,
-            "importance": 0.5008095556861406,
-            "direction": "increases"
-          },
-          {
-            "feature": "model_market_divergence",
-            "shap_value": 0.3859155144131833,
-            "importance": 0.3859155144131833,
-            "direction": "increases"
-          },
-          {
-            "feature": "market_movement_units",
-            "shap_value": -0.37845398674039055,
-            "importance": 0.37845398674039055,
-            "direction": "decreases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "Washington Commanders",
-      "home_team": "Arizona Cardinals",
-      "predicted_spread": 7.16,
-      "predicted_winner": "Arizona Cardinals",
-      "confidence_score": 0.702,
-      "is_high_confidence": 1,
-      "vegas_spread": 6.5,
-      "model_market_divergence": 0.66,
-      "market_movement": -13.0,
-      "game_time": "09:25 PM",
-      "shap_explanation": {
-        "shap_values": [
-          0.10657546367533048,
-          -0.3716085359527814,
-          0.1833069003267971,
-          0.5786602883632418,
-          0.005363268769051501,
-          -0.25808689119721406,
-          0.09522767287099355,
-          0.9403856603010214,
-          0.21678901861145447,
-          0.0,
-          0.03367115980729068,
-          0.17002810703133775,
-          0.2755908236041986,
-          0.12081440581683683,
-          0.10102692683006012,
-          0.02554743897070125,
-          0.0013533393613973032,
-          -0.27282542395214066,
-          0.49805655405146587,
-          -0.07759474274946662,
-          -0.028889506420408963,
-          0.03191327063209144,
-          -0.007275749719938176,
-          0.022211943100382995,
-          -0.0010848753916408783,
-          0.01196233862035477,
-          -0.027382337781722867,
-          -0.4119418045991092,
-          0.3615963674228595,
-          -0.04753803043174713,
-          -0.2653751982837605,
-          -0.13495306417289563,
-          -0.253623922721173,
-          0.157545164718918,
-          -0.08466399602340459,
-          0.1690594333386764,
-          0.07888623583216599,
-          -0.06590154485014973,
-          0.018546033030081618,
-          0.018174560633960935,
-          -0.05082025503546902,
-          -0.17740275971503067,
-          0.2923193791286093,
-          -0.4992349868909078,
-          0.05774030801690332,
-          0.37159642630038436,
-          -0.4312048535562974,
-          0.16448326277511968,
-          0.053457098884646254,
-          -0.03267124803449405,
-          0.052320875979266074,
-          0.00012421217517839976,
-          0.10428861881355822,
-          0.0402485394174974,
-          -0.22417703629633706,
-          -0.27330333542397056,
-          0.041330669676291336,
-          -0.41408656278546674,
-          -0.008682043451990466,
-          -0.0022846478224528254,
-          0.21210389708558922,
-          -0.0511286869958397,
-          0.07369287790221221,
-          -0.10227981628198578,
-          1.0760094505669757,
-          -0.04659684657541746,
-          -0.006508576019634802,
-          -0.00015995572415704372,
-          0.06757648667082009,
-          -0.02781125151505286,
-          0.2604094633201413,
-          0.4014121309241963,
-          0.1392281701572402,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": 0.10657546367533048,
-            "importance": 0.10657546367533048
-          },
-          "away_avg_points_L5": {
-            "shap_value": -0.3716085359527814,
-            "importance": 0.3716085359527814
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": 0.1833069003267971,
-            "importance": 0.1833069003267971
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": 0.5786602883632418,
-            "importance": 0.5786602883632418
-          },
-          "home_win_rate_L5": {
-            "shap_value": 0.005363268769051501,
-            "importance": 0.005363268769051501
-          },
-          "away_win_rate_L5": {
-            "shap_value": -0.25808689119721406,
-            "importance": 0.25808689119721406
-          },
-          "home_diff_trend": {
-            "shap_value": 0.09522767287099355,
-            "importance": 0.09522767287099355
-          },
-          "away_diff_trend": {
-            "shap_value": 0.9403856603010214,
-            "importance": 0.9403856603010214
-          },
-          "point_spread_estimate": {
-            "shap_value": 0.21678901861145447,
-            "importance": 0.21678901861145447
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": 0.03367115980729068,
-            "importance": 0.03367115980729068
-          },
-          "week": {
-            "shap_value": 0.17002810703133775,
-            "importance": 0.17002810703133775
-          },
-          "is_division_game": {
-            "shap_value": 0.2755908236041986,
-            "importance": 0.2755908236041986
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.12081440581683683,
-            "importance": 0.12081440581683683
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": 0.10102692683006012,
-            "importance": 0.10102692683006012
-          },
-          "home_momentum": {
-            "shap_value": 0.02554743897070125,
-            "importance": 0.02554743897070125
-          },
-          "away_momentum": {
-            "shap_value": 0.0013533393613973032,
-            "importance": 0.0013533393613973032
-          },
-          "momentum_advantage": {
-            "shap_value": -0.27282542395214066,
-            "importance": 0.27282542395214066
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.49805655405146587,
-            "importance": 0.49805655405146587
-          },
-          "away_opponent_strength": {
-            "shap_value": -0.07759474274946662,
-            "importance": 0.07759474274946662
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.028889506420408963,
-            "importance": 0.028889506420408963
-          },
-          "week_normalized": {
-            "shap_value": 0.03191327063209144,
-            "importance": 0.03191327063209144
-          },
-          "is_early_season": {
-            "shap_value": -0.007275749719938176,
-            "importance": 0.007275749719938176
-          },
-          "is_mid_season": {
-            "shap_value": 0.022211943100382995,
-            "importance": 0.022211943100382995
-          },
-          "is_late_season": {
-            "shap_value": -0.0010848753916408783,
-            "importance": 0.0010848753916408783
-          },
-          "h2h_home_win_rate": {
-            "shap_value": 0.01196233862035477,
-            "importance": 0.01196233862035477
-          },
-          "h2h_games_played": {
-            "shap_value": -0.027382337781722867,
-            "importance": 0.027382337781722867
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.4119418045991092,
-            "importance": 0.4119418045991092
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.3615963674228595,
-            "importance": 0.3615963674228595
-          },
-          "consistency_advantage": {
-            "shap_value": -0.04753803043174713,
-            "importance": 0.04753803043174713
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.2653751982837605,
-            "importance": 0.2653751982837605
-          },
-          "away_scoring_trend": {
-            "shap_value": -0.13495306417289563,
-            "importance": 0.13495306417289563
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.253623922721173,
-            "importance": 0.253623922721173
-          },
-          "home_yards_per_play": {
-            "shap_value": 0.157545164718918,
-            "importance": 0.157545164718918
-          },
-          "away_yards_per_play": {
-            "shap_value": -0.08466399602340459,
-            "importance": 0.08466399602340459
-          },
-          "home_explosive_rate": {
-            "shap_value": 0.1690594333386764,
-            "importance": 0.1690594333386764
-          },
-          "away_explosive_rate": {
-            "shap_value": 0.07888623583216599,
-            "importance": 0.07888623583216599
-          },
-          "home_third_down_success": {
-            "shap_value": -0.06590154485014973,
-            "importance": 0.06590154485014973
-          },
-          "away_third_down_success": {
-            "shap_value": 0.018546033030081618,
-            "importance": 0.018546033030081618
-          },
-          "home_red_zone_td": {
-            "shap_value": 0.018174560633960935,
-            "importance": 0.018174560633960935
-          },
-          "away_red_zone_td": {
-            "shap_value": -0.05082025503546902,
-            "importance": 0.05082025503546902
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.17740275971503067,
-            "importance": 0.17740275971503067
-          },
-          "home_team_tier": {
-            "shap_value": 0.2923193791286093,
-            "importance": 0.2923193791286093
-          },
-          "away_team_tier": {
-            "shap_value": -0.4992349868909078,
-            "importance": 0.4992349868909078
-          },
-          "tier_matchup": {
-            "shap_value": 0.05774030801690332,
-            "importance": 0.05774030801690332
-          },
-          "home_form_pca1": {
-            "shap_value": 0.37159642630038436,
-            "importance": 0.37159642630038436
-          },
-          "home_form_pca2": {
-            "shap_value": -0.4312048535562974,
-            "importance": 0.4312048535562974
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.16448326277511968,
-            "importance": 0.16448326277511968
-          },
-          "away_travel_miles_21d": {
-            "shap_value": 0.053457098884646254,
-            "importance": 0.053457098884646254
-          },
-          "home_back_to_back_away": {
-            "shap_value": -0.03267124803449405,
-            "importance": 0.03267124803449405
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.052320875979266074,
-            "importance": 0.052320875979266074
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.00012421217517839976,
-            "importance": 0.00012421217517839976
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.10428861881355822,
-            "importance": 0.10428861881355822
-          },
-          "travel_advantage": {
-            "shap_value": 0.0402485394174974,
-            "importance": 0.0402485394174974
-          },
-          "home_qb_continuity": {
-            "shap_value": -0.22417703629633706,
-            "importance": 0.22417703629633706
-          },
-          "away_qb_continuity": {
-            "shap_value": -0.27330333542397056,
-            "importance": 0.27330333542397056
-          },
-          "home_ol_continuity": {
-            "shap_value": 0.041330669676291336,
-            "importance": 0.041330669676291336
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.41408656278546674,
-            "importance": 0.41408656278546674
-          },
-          "home_qb_change_flag": {
-            "shap_value": -0.008682043451990466,
-            "importance": 0.008682043451990466
-          },
-          "away_qb_change_flag": {
-            "shap_value": -0.0022846478224528254,
-            "importance": 0.0022846478224528254
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.21210389708558922,
-            "importance": 0.21210389708558922
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": -0.0511286869958397,
-            "importance": 0.0511286869958397
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": 0.07369287790221221,
-            "importance": 0.07369287790221221
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.10227981628198578,
-            "importance": 0.10227981628198578
-          },
-          "home_coach_aggression": {
-            "shap_value": 1.0760094505669757,
-            "importance": 1.0760094505669757
-          },
-          "away_coach_aggression": {
-            "shap_value": -0.04659684657541746,
-            "importance": 0.04659684657541746
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": -0.00015995572415704372,
-            "importance": 0.00015995572415704372
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.06757648667082009,
-            "importance": 0.06757648667082009
-          },
-          "market_movement_units": {
-            "shap_value": -0.02781125151505286,
-            "importance": 0.02781125151505286
-          },
-          "market_closing_line": {
-            "shap_value": 0.2604094633201413,
-            "importance": 0.2604094633201413
-          },
-          "model_market_divergence": {
-            "shap_value": 0.4014121309241963,
-            "importance": 0.4014121309241963
-          },
-          "prediction_confidence": {
-            "shap_value": 0.1392281701572402,
-            "importance": 0.1392281701572402
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 1.0760094505669757,
-            "importance": 1.0760094505669757,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_diff_trend",
-            "shap_value": 0.9403856603010214,
-            "importance": 0.9403856603010214,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_avg_allowed_L5",
-            "shap_value": 0.5786602883632418,
-            "importance": 0.5786602883632418,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_team_tier",
-            "shap_value": -0.4992349868909078,
-            "importance": 0.4992349868909078,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.49805655405146587,
-            "importance": 0.49805655405146587,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_form_pca2",
-            "shap_value": -0.4312048535562974,
-            "importance": 0.4312048535562974,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_ol_continuity",
-            "shap_value": -0.41408656278546674,
-            "importance": 0.41408656278546674,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.4119418045991092,
-            "importance": 0.4119418045991092,
-            "direction": "decreases"
-          },
-          {
-            "feature": "model_market_divergence",
-            "shap_value": 0.4014121309241963,
-            "importance": 0.4014121309241963,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_avg_points_L5",
-            "shap_value": -0.3716085359527814,
-            "importance": 0.3716085359527814,
-            "direction": "decreases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "Baltimore Ravens",
-      "home_team": "Houston Texans",
-      "predicted_spread": 3.8,
-      "predicted_winner": "Houston Texans",
-      "confidence_score": 0.673,
+      "away_team": "Carolina Panthers",
+      "home_team": "Tampa Bay Buccaneers",
+      "predicted_spread": -0.08,
+      "predicted_winner": "Carolina Panthers",
+      "confidence_score": 0.646,
       "is_high_confidence": 0,
-      "vegas_spread": 6.5,
-      "model_market_divergence": 2.7,
-      "market_movement": -13.0,
-      "game_time": "06:00 PM",
+      "vegas_spread": 3.5,
+      "model_market_divergence": 3.58,
+      "market_movement": -7.0,
+      "game_time": "01:15 AM",
       "shap_explanation": {
         "shap_values": [
-          0.07447081686805593,
-          -0.27952448370840005,
-          0.2764648671275009,
-          -0.7432689186534321,
-          0.011829992533585028,
-          -0.2085025006093383,
-          0.2185837228673242,
-          0.7469348087360501,
-          0.09982848668475469,
+          -0.1802307037313531,
+          0.012386877719582117,
+          -0.14176217365050547,
+          0.46508618652494876,
+          0.08661815514417867,
+          0.17059041151031806,
+          -0.511934195365365,
+          -0.8726158055581509,
+          0.07281876123928946,
           0.0,
-          0.029694029763941216,
-          0.16666288011646344,
-          0.27864302229252275,
-          0.14402483328901514,
-          0.10095008466862623,
-          0.010138963709608787,
-          0.009656921256416382,
-          -0.17767866773595997,
-          0.416620585447974,
-          -0.0973810940157788,
-          -0.0325396667785536,
-          0.06000661672586546,
-          0.0005200625111137924,
-          0.02104191172677474,
-          -0.008184701668086235,
-          -0.003324759444602492,
-          -0.04618842312088816,
-          -0.4448280184721336,
-          0.3536444593264985,
-          0.012781398984122632,
-          -0.2809397240588498,
-          -0.06583489094853441,
-          -0.18021750212908283,
-          0.16822330991994472,
-          -0.053020487773465706,
-          0.14141419179511672,
-          0.04314284420466407,
-          -0.06072214444139373,
-          0.034170694672695845,
-          0.0479164819061225,
-          -0.020100928668798587,
-          -0.14261846870543265,
-          0.32058134120583476,
-          -0.4362444055932083,
-          0.0582984896451926,
-          0.5097566015635562,
-          -0.34830436817393795,
-          0.21511458078974272,
-          0.013485208528372823,
-          -0.07701196197627723,
-          0.06560860430149404,
-          0.00012421217517839976,
-          0.10443999533452306,
-          0.005868256151970001,
-          -0.24787384429691314,
-          -0.2362777043628944,
-          0.024570141441120085,
-          -0.3921129881596066,
-          -0.008682043451990466,
-          -0.0022846478224528254,
-          0.19684646213664508,
-          0.00042993780898058275,
-          -0.014373502807939644,
-          -0.07587748245638422,
-          1.0543407737713302,
-          0.029922872438300913,
-          -0.006508576019634802,
-          -0.00015995572415704372,
-          0.05255336113601999,
-          0.030845958856452835,
-          0.339742200515405,
-          0.3968990951769163,
-          0.20203684418275755,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": 0.07447081686805593,
-            "importance": 0.07447081686805593
-          },
-          "away_avg_points_L5": {
-            "shap_value": -0.27952448370840005,
-            "importance": 0.27952448370840005
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": 0.2764648671275009,
-            "importance": 0.2764648671275009
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": -0.7432689186534321,
-            "importance": 0.7432689186534321
-          },
-          "home_win_rate_L5": {
-            "shap_value": 0.011829992533585028,
-            "importance": 0.011829992533585028
-          },
-          "away_win_rate_L5": {
-            "shap_value": -0.2085025006093383,
-            "importance": 0.2085025006093383
-          },
-          "home_diff_trend": {
-            "shap_value": 0.2185837228673242,
-            "importance": 0.2185837228673242
-          },
-          "away_diff_trend": {
-            "shap_value": 0.7469348087360501,
-            "importance": 0.7469348087360501
-          },
-          "point_spread_estimate": {
-            "shap_value": 0.09982848668475469,
-            "importance": 0.09982848668475469
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": 0.029694029763941216,
-            "importance": 0.029694029763941216
-          },
-          "week": {
-            "shap_value": 0.16666288011646344,
-            "importance": 0.16666288011646344
-          },
-          "is_division_game": {
-            "shap_value": 0.27864302229252275,
-            "importance": 0.27864302229252275
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.14402483328901514,
-            "importance": 0.14402483328901514
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": 0.10095008466862623,
-            "importance": 0.10095008466862623
-          },
-          "home_momentum": {
-            "shap_value": 0.010138963709608787,
-            "importance": 0.010138963709608787
-          },
-          "away_momentum": {
-            "shap_value": 0.009656921256416382,
-            "importance": 0.009656921256416382
-          },
-          "momentum_advantage": {
-            "shap_value": -0.17767866773595997,
-            "importance": 0.17767866773595997
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.416620585447974,
-            "importance": 0.416620585447974
-          },
-          "away_opponent_strength": {
-            "shap_value": -0.0973810940157788,
-            "importance": 0.0973810940157788
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.0325396667785536,
-            "importance": 0.0325396667785536
-          },
-          "week_normalized": {
-            "shap_value": 0.06000661672586546,
-            "importance": 0.06000661672586546
-          },
-          "is_early_season": {
-            "shap_value": 0.0005200625111137924,
-            "importance": 0.0005200625111137924
-          },
-          "is_mid_season": {
-            "shap_value": 0.02104191172677474,
-            "importance": 0.02104191172677474
-          },
-          "is_late_season": {
-            "shap_value": -0.008184701668086235,
-            "importance": 0.008184701668086235
-          },
-          "h2h_home_win_rate": {
-            "shap_value": -0.003324759444602492,
-            "importance": 0.003324759444602492
-          },
-          "h2h_games_played": {
-            "shap_value": -0.04618842312088816,
-            "importance": 0.04618842312088816
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.4448280184721336,
-            "importance": 0.4448280184721336
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.3536444593264985,
-            "importance": 0.3536444593264985
-          },
-          "consistency_advantage": {
-            "shap_value": 0.012781398984122632,
-            "importance": 0.012781398984122632
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.2809397240588498,
-            "importance": 0.2809397240588498
-          },
-          "away_scoring_trend": {
-            "shap_value": -0.06583489094853441,
-            "importance": 0.06583489094853441
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.18021750212908283,
-            "importance": 0.18021750212908283
-          },
-          "home_yards_per_play": {
-            "shap_value": 0.16822330991994472,
-            "importance": 0.16822330991994472
-          },
-          "away_yards_per_play": {
-            "shap_value": -0.053020487773465706,
-            "importance": 0.053020487773465706
-          },
-          "home_explosive_rate": {
-            "shap_value": 0.14141419179511672,
-            "importance": 0.14141419179511672
-          },
-          "away_explosive_rate": {
-            "shap_value": 0.04314284420466407,
-            "importance": 0.04314284420466407
-          },
-          "home_third_down_success": {
-            "shap_value": -0.06072214444139373,
-            "importance": 0.06072214444139373
-          },
-          "away_third_down_success": {
-            "shap_value": 0.034170694672695845,
-            "importance": 0.034170694672695845
-          },
-          "home_red_zone_td": {
-            "shap_value": 0.0479164819061225,
-            "importance": 0.0479164819061225
-          },
-          "away_red_zone_td": {
-            "shap_value": -0.020100928668798587,
-            "importance": 0.020100928668798587
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.14261846870543265,
-            "importance": 0.14261846870543265
-          },
-          "home_team_tier": {
-            "shap_value": 0.32058134120583476,
-            "importance": 0.32058134120583476
-          },
-          "away_team_tier": {
-            "shap_value": -0.4362444055932083,
-            "importance": 0.4362444055932083
-          },
-          "tier_matchup": {
-            "shap_value": 0.0582984896451926,
-            "importance": 0.0582984896451926
-          },
-          "home_form_pca1": {
-            "shap_value": 0.5097566015635562,
-            "importance": 0.5097566015635562
-          },
-          "home_form_pca2": {
-            "shap_value": -0.34830436817393795,
-            "importance": 0.34830436817393795
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.21511458078974272,
-            "importance": 0.21511458078974272
-          },
-          "away_travel_miles_21d": {
-            "shap_value": 0.013485208528372823,
-            "importance": 0.013485208528372823
-          },
-          "home_back_to_back_away": {
-            "shap_value": -0.07701196197627723,
-            "importance": 0.07701196197627723
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.06560860430149404,
-            "importance": 0.06560860430149404
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.00012421217517839976,
-            "importance": 0.00012421217517839976
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.10443999533452306,
-            "importance": 0.10443999533452306
-          },
-          "travel_advantage": {
-            "shap_value": 0.005868256151970001,
-            "importance": 0.005868256151970001
-          },
-          "home_qb_continuity": {
-            "shap_value": -0.24787384429691314,
-            "importance": 0.24787384429691314
-          },
-          "away_qb_continuity": {
-            "shap_value": -0.2362777043628944,
-            "importance": 0.2362777043628944
-          },
-          "home_ol_continuity": {
-            "shap_value": 0.024570141441120085,
-            "importance": 0.024570141441120085
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.3921129881596066,
-            "importance": 0.3921129881596066
-          },
-          "home_qb_change_flag": {
-            "shap_value": -0.008682043451990466,
-            "importance": 0.008682043451990466
-          },
-          "away_qb_change_flag": {
-            "shap_value": -0.0022846478224528254,
-            "importance": 0.0022846478224528254
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.19684646213664508,
-            "importance": 0.19684646213664508
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": 0.00042993780898058275,
-            "importance": 0.00042993780898058275
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": -0.014373502807939644,
-            "importance": 0.014373502807939644
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.07587748245638422,
-            "importance": 0.07587748245638422
-          },
-          "home_coach_aggression": {
-            "shap_value": 1.0543407737713302,
-            "importance": 1.0543407737713302
-          },
-          "away_coach_aggression": {
-            "shap_value": 0.029922872438300913,
-            "importance": 0.029922872438300913
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": -0.00015995572415704372,
-            "importance": 0.00015995572415704372
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.05255336113601999,
-            "importance": 0.05255336113601999
-          },
-          "market_movement_units": {
-            "shap_value": 0.030845958856452835,
-            "importance": 0.030845958856452835
-          },
-          "market_closing_line": {
-            "shap_value": 0.339742200515405,
-            "importance": 0.339742200515405
-          },
-          "model_market_divergence": {
-            "shap_value": 0.3968990951769163,
-            "importance": 0.3968990951769163
-          },
-          "prediction_confidence": {
-            "shap_value": 0.20203684418275755,
-            "importance": 0.20203684418275755
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 1.0543407737713302,
-            "importance": 1.0543407737713302,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_diff_trend",
-            "shap_value": 0.7469348087360501,
-            "importance": 0.7469348087360501,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_avg_allowed_L5",
-            "shap_value": -0.7432689186534321,
-            "importance": 0.7432689186534321,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_form_pca1",
-            "shap_value": 0.5097566015635562,
-            "importance": 0.5097566015635562,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.4448280184721336,
-            "importance": 0.4448280184721336,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_team_tier",
-            "shap_value": -0.4362444055932083,
-            "importance": 0.4362444055932083,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.416620585447974,
-            "importance": 0.416620585447974,
-            "direction": "increases"
-          },
-          {
-            "feature": "model_market_divergence",
-            "shap_value": 0.3968990951769163,
-            "importance": 0.3968990951769163,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_ol_continuity",
-            "shap_value": -0.3921129881596066,
-            "importance": 0.3921129881596066,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_point_diff_variance",
-            "shap_value": 0.3536444593264985,
-            "importance": 0.3536444593264985,
-            "direction": "increases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "Seattle Seahawks",
-      "home_team": "San Francisco 49ers",
-      "predicted_spread": 3.34,
-      "predicted_winner": "San Francisco 49ers",
-      "confidence_score": 0.673,
-      "is_high_confidence": 0,
-      "vegas_spread": 1.5,
-      "model_market_divergence": 1.84,
-      "market_movement": -3.0,
-      "game_time": "09:25 PM",
-      "shap_explanation": {
-        "shap_values": [
-          0.08673818662218213,
-          -0.004081276460067898,
-          0.23880409857643825,
-          -0.42756525436255116,
-          -0.04920619795692801,
-          0.006742654540495323,
-          0.04021665768364699,
-          -0.17447326994220716,
-          -0.196150283877991,
-          0.0,
-          0.018877293774545764,
-          0.2283575183361103,
-          -0.48538991686439403,
-          0.1669345288321674,
-          0.020940684579660456,
-          0.05876147546230755,
-          -0.05274315220156993,
-          -0.13035275680406605,
-          0.5997864775096287,
-          -0.16500984818314024,
-          -0.10837240616492216,
-          0.09565835072965853,
-          -0.021630263788138107,
-          0.022211943100382995,
-          -0.002229946608987916,
-          -0.017749569121038818,
-          -0.038178695354448,
-          -0.9865641342227548,
-          0.32442471662489053,
-          -0.020554468451015,
-          -0.3106478003034232,
-          0.021169870632028777,
-          -0.19332761462166964,
-          -0.04924707147731226,
-          -0.08023640673525563,
-          -0.05323410466101052,
-          -0.055671389089094137,
-          -0.23008569731507436,
-          -0.011015084196023962,
-          -0.014890984186713467,
-          -0.07798710865365138,
-          -0.2382550338894353,
-          0.13610242398013553,
-          -0.7272185683397484,
-          -0.28155614484786673,
-          0.2593390951113531,
-          -0.24666018938773468,
-          0.3367537658299324,
-          0.021961214432842553,
-          -0.12120596262400796,
-          0.052786071066988856,
+          -0.02601552509411107,
+          0.06551701176185531,
+          -0.20910098760850573,
+          0.1758645401080263,
+          -0.005798613373087846,
+          -0.017947569414485543,
+          -0.1367901135931612,
+          -0.23078216355719883,
+          0.4428380504124992,
+          0.009709062869587441,
+          -0.3517695998147361,
+          0.0026661633917728976,
+          0.054099307602009504,
+          0.04112344044681322,
+          -0.0018639765505668038,
+          0.017311876435191317,
+          -0.11736786273918398,
+          -0.9085863233765886,
+          0.4595800271153226,
+          0.024974770320625908,
+          -0.3260245234949838,
+          -0.020402322715140215,
+          -0.3596066889664665,
+          -0.0002842041813389784,
+          0.3360842009332062,
+          -0.13546501462311128,
+          -0.10209106153855828,
+          -0.04484184765131829,
+          -0.04969818570952043,
+          -0.24041725902441613,
+          -0.1647326929076371,
+          -0.22997745085435092,
+          0.27746805920890266,
+          -0.29397829476687093,
+          -0.10283662276465509,
+          0.08622563673131495,
+          -0.30960756700382247,
+          0.3042646640725107,
+          0.0035924980748677626,
+          0.017444584101322106,
+          0.0887729552018176,
           0.0001466311425974709,
-          0.07369926652385538,
-          0.0054530296336352535,
-          -0.027986404209088392,
-          -0.2953394725780929,
-          -0.0681975573464564,
-          -0.34742911504251794,
-          -0.008682043451990466,
-          -0.0022846478224528254,
-          0.18237143491355512,
-          -0.002798262543567205,
-          -0.013102170690463027,
-          -0.0817344316972293,
-          0.9739028480564894,
-          -0.11545637640219425,
-          -0.006508576019634802,
-          -0.004902630315482384,
-          0.037562899714287994,
-          0.020611272985836208,
-          0.08685700107185128,
-          0.29206500483947906,
-          0.11163400725502981,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": 0.08673818662218213,
-            "importance": 0.08673818662218213
-          },
-          "away_avg_points_L5": {
-            "shap_value": -0.004081276460067898,
-            "importance": 0.004081276460067898
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": 0.23880409857643825,
-            "importance": 0.23880409857643825
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": -0.42756525436255116,
-            "importance": 0.42756525436255116
-          },
-          "home_win_rate_L5": {
-            "shap_value": -0.04920619795692801,
-            "importance": 0.04920619795692801
-          },
-          "away_win_rate_L5": {
-            "shap_value": 0.006742654540495323,
-            "importance": 0.006742654540495323
-          },
-          "home_diff_trend": {
-            "shap_value": 0.04021665768364699,
-            "importance": 0.04021665768364699
-          },
-          "away_diff_trend": {
-            "shap_value": -0.17447326994220716,
-            "importance": 0.17447326994220716
-          },
-          "point_spread_estimate": {
-            "shap_value": -0.196150283877991,
-            "importance": 0.196150283877991
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": 0.018877293774545764,
-            "importance": 0.018877293774545764
-          },
-          "week": {
-            "shap_value": 0.2283575183361103,
-            "importance": 0.2283575183361103
-          },
-          "is_division_game": {
-            "shap_value": -0.48538991686439403,
-            "importance": 0.48538991686439403
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.1669345288321674,
-            "importance": 0.1669345288321674
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": 0.020940684579660456,
-            "importance": 0.020940684579660456
-          },
-          "home_momentum": {
-            "shap_value": 0.05876147546230755,
-            "importance": 0.05876147546230755
-          },
-          "away_momentum": {
-            "shap_value": -0.05274315220156993,
-            "importance": 0.05274315220156993
-          },
-          "momentum_advantage": {
-            "shap_value": -0.13035275680406605,
-            "importance": 0.13035275680406605
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.5997864775096287,
-            "importance": 0.5997864775096287
-          },
-          "away_opponent_strength": {
-            "shap_value": -0.16500984818314024,
-            "importance": 0.16500984818314024
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.10837240616492216,
-            "importance": 0.10837240616492216
-          },
-          "week_normalized": {
-            "shap_value": 0.09565835072965853,
-            "importance": 0.09565835072965853
-          },
-          "is_early_season": {
-            "shap_value": -0.021630263788138107,
-            "importance": 0.021630263788138107
-          },
-          "is_mid_season": {
-            "shap_value": 0.022211943100382995,
-            "importance": 0.022211943100382995
-          },
-          "is_late_season": {
-            "shap_value": -0.002229946608987916,
-            "importance": 0.002229946608987916
-          },
-          "h2h_home_win_rate": {
-            "shap_value": -0.017749569121038818,
-            "importance": 0.017749569121038818
-          },
-          "h2h_games_played": {
-            "shap_value": -0.038178695354448,
-            "importance": 0.038178695354448
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.9865641342227548,
-            "importance": 0.9865641342227548
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.32442471662489053,
-            "importance": 0.32442471662489053
-          },
-          "consistency_advantage": {
-            "shap_value": -0.020554468451015,
-            "importance": 0.020554468451015
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.3106478003034232,
-            "importance": 0.3106478003034232
-          },
-          "away_scoring_trend": {
-            "shap_value": 0.021169870632028777,
-            "importance": 0.021169870632028777
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.19332761462166964,
-            "importance": 0.19332761462166964
-          },
-          "home_yards_per_play": {
-            "shap_value": -0.04924707147731226,
-            "importance": 0.04924707147731226
-          },
-          "away_yards_per_play": {
-            "shap_value": -0.08023640673525563,
-            "importance": 0.08023640673525563
-          },
-          "home_explosive_rate": {
-            "shap_value": -0.05323410466101052,
-            "importance": 0.05323410466101052
-          },
-          "away_explosive_rate": {
-            "shap_value": -0.055671389089094137,
-            "importance": 0.055671389089094137
-          },
-          "home_third_down_success": {
-            "shap_value": -0.23008569731507436,
-            "importance": 0.23008569731507436
-          },
-          "away_third_down_success": {
-            "shap_value": -0.011015084196023962,
-            "importance": 0.011015084196023962
-          },
-          "home_red_zone_td": {
-            "shap_value": -0.014890984186713467,
-            "importance": 0.014890984186713467
-          },
-          "away_red_zone_td": {
-            "shap_value": -0.07798710865365138,
-            "importance": 0.07798710865365138
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.2382550338894353,
-            "importance": 0.2382550338894353
-          },
-          "home_team_tier": {
-            "shap_value": 0.13610242398013553,
-            "importance": 0.13610242398013553
-          },
-          "away_team_tier": {
-            "shap_value": -0.7272185683397484,
-            "importance": 0.7272185683397484
-          },
-          "tier_matchup": {
-            "shap_value": -0.28155614484786673,
-            "importance": 0.28155614484786673
-          },
-          "home_form_pca1": {
-            "shap_value": 0.2593390951113531,
-            "importance": 0.2593390951113531
-          },
-          "home_form_pca2": {
-            "shap_value": -0.24666018938773468,
-            "importance": 0.24666018938773468
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.3367537658299324,
-            "importance": 0.3367537658299324
-          },
-          "away_travel_miles_21d": {
-            "shap_value": 0.021961214432842553,
-            "importance": 0.021961214432842553
-          },
-          "home_back_to_back_away": {
-            "shap_value": -0.12120596262400796,
-            "importance": 0.12120596262400796
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.052786071066988856,
-            "importance": 0.052786071066988856
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.0001466311425974709,
-            "importance": 0.0001466311425974709
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.07369926652385538,
-            "importance": 0.07369926652385538
-          },
-          "travel_advantage": {
-            "shap_value": 0.0054530296336352535,
-            "importance": 0.0054530296336352535
-          },
-          "home_qb_continuity": {
-            "shap_value": -0.027986404209088392,
-            "importance": 0.027986404209088392
-          },
-          "away_qb_continuity": {
-            "shap_value": -0.2953394725780929,
-            "importance": 0.2953394725780929
-          },
-          "home_ol_continuity": {
-            "shap_value": -0.0681975573464564,
-            "importance": 0.0681975573464564
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.34742911504251794,
-            "importance": 0.34742911504251794
-          },
-          "home_qb_change_flag": {
-            "shap_value": -0.008682043451990466,
-            "importance": 0.008682043451990466
-          },
-          "away_qb_change_flag": {
-            "shap_value": -0.0022846478224528254,
-            "importance": 0.0022846478224528254
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.18237143491355512,
-            "importance": 0.18237143491355512
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": -0.002798262543567205,
-            "importance": 0.002798262543567205
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": -0.013102170690463027,
-            "importance": 0.013102170690463027
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.0817344316972293,
-            "importance": 0.0817344316972293
-          },
-          "home_coach_aggression": {
-            "shap_value": 0.9739028480564894,
-            "importance": 0.9739028480564894
-          },
-          "away_coach_aggression": {
-            "shap_value": -0.11545637640219425,
-            "importance": 0.11545637640219425
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": -0.004902630315482384,
-            "importance": 0.004902630315482384
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.037562899714287994,
-            "importance": 0.037562899714287994
-          },
-          "market_movement_units": {
-            "shap_value": 0.020611272985836208,
-            "importance": 0.020611272985836208
-          },
-          "market_closing_line": {
-            "shap_value": 0.08685700107185128,
-            "importance": 0.08685700107185128
-          },
-          "model_market_divergence": {
-            "shap_value": 0.29206500483947906,
-            "importance": 0.29206500483947906
-          },
-          "prediction_confidence": {
-            "shap_value": 0.11163400725502981,
-            "importance": 0.11163400725502981
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.9865641342227548,
-            "importance": 0.9865641342227548,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 0.9739028480564894,
-            "importance": 0.9739028480564894,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_team_tier",
-            "shap_value": -0.7272185683397484,
-            "importance": 0.7272185683397484,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.5997864775096287,
-            "importance": 0.5997864775096287,
-            "direction": "increases"
-          },
-          {
-            "feature": "is_division_game",
-            "shap_value": -0.48538991686439403,
-            "importance": 0.48538991686439403,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_avg_allowed_L5",
-            "shap_value": -0.42756525436255116,
-            "importance": 0.42756525436255116,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_ol_continuity",
-            "shap_value": -0.34742911504251794,
-            "importance": 0.34742911504251794,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_travel_miles_21d",
-            "shap_value": 0.3367537658299324,
-            "importance": 0.3367537658299324,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_point_diff_variance",
-            "shap_value": 0.32442471662489053,
-            "importance": 0.32442471662489053,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_scoring_trend",
-            "shap_value": -0.3106478003034232,
-            "importance": 0.3106478003034232,
-            "direction": "decreases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "Atlanta Falcons",
-      "home_team": "Minnesota Vikings",
-      "predicted_spread": 3.6,
-      "predicted_winner": "Minnesota Vikings",
-      "confidence_score": 0.671,
-      "is_high_confidence": 0,
-      "vegas_spread": 6.5,
-      "model_market_divergence": 2.9,
-      "market_movement": -13.0,
-      "game_time": "06:00 PM",
-      "shap_explanation": {
-        "shap_values": [
-          -0.19986564442166535,
-          -0.26999496908279524,
-          -0.12039351368007488,
-          0.2012842844711821,
-          0.1054381075477977,
-          0.04909549595493104,
-          0.25173192112698245,
-          0.4063638451763817,
-          -0.1100613998269916,
-          0.0,
-          -0.010784020083572727,
-          0.1280954972891209,
-          0.13038504219775007,
-          0.16175621576145838,
-          0.058555054165924506,
-          0.01879242084609473,
-          -0.20297312193973496,
-          -0.2529201208713485,
-          0.4337155514597101,
-          -0.1023588337246779,
-          -0.20101534583317104,
-          0.005625004470769,
-          0.039158298137044766,
-          0.020479362124592625,
-          -0.007399988572187794,
-          0.01632653099892799,
-          -0.1265151952972414,
-          -0.5592740221913283,
-          0.277449492688457,
-          0.08384934038970926,
-          -0.30103959912651534,
-          -0.03110421571153445,
-          -0.2664166354810623,
-          -0.22272269839927922,
-          0.25881669559094617,
-          -0.1473125790311832,
-          -0.006133359592708985,
-          -0.17603749528363863,
-          0.23585019959597048,
-          -0.22606215728264942,
-          0.10566339606879865,
-          -0.21926550867041947,
-          0.33105065705976133,
-          -0.2735361240468268,
-          -0.07338560399641994,
-          0.09953353687766552,
-          -0.28566470859918364,
-          0.31907437728440075,
-          -0.04838751623849589,
-          0.0052676042874009,
-          0.1022467901226095,
-          0.0001466311425974709,
-          0.07396999113589948,
-          0.014807785316809614,
-          0.1332721009802027,
-          0.02499827442209508,
-          0.020588387510794063,
-          -0.35480343537954384,
-          0.0004081637927447446,
-          -0.007778602687976672,
-          0.0368514898513807,
-          -0.07687392025701996,
-          -0.034119073614760964,
-          -0.10847164752263037,
-          1.0349703050147845,
-          -0.04406567352657305,
-          -0.006508576019634802,
-          -0.0003417374475657198,
-          0.01580934624863545,
-          -0.135313407880533,
-          0.30414021222561727,
-          0.36035227937992204,
-          0.19641038424578547,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": -0.19986564442166535,
-            "importance": 0.19986564442166535
-          },
-          "away_avg_points_L5": {
-            "shap_value": -0.26999496908279524,
-            "importance": 0.26999496908279524
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": -0.12039351368007488,
-            "importance": 0.12039351368007488
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": 0.2012842844711821,
-            "importance": 0.2012842844711821
-          },
-          "home_win_rate_L5": {
-            "shap_value": 0.1054381075477977,
-            "importance": 0.1054381075477977
-          },
-          "away_win_rate_L5": {
-            "shap_value": 0.04909549595493104,
-            "importance": 0.04909549595493104
-          },
-          "home_diff_trend": {
-            "shap_value": 0.25173192112698245,
-            "importance": 0.25173192112698245
-          },
-          "away_diff_trend": {
-            "shap_value": 0.4063638451763817,
-            "importance": 0.4063638451763817
-          },
-          "point_spread_estimate": {
-            "shap_value": -0.1100613998269916,
-            "importance": 0.1100613998269916
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": -0.010784020083572727,
-            "importance": 0.010784020083572727
-          },
-          "week": {
-            "shap_value": 0.1280954972891209,
-            "importance": 0.1280954972891209
-          },
-          "is_division_game": {
-            "shap_value": 0.13038504219775007,
-            "importance": 0.13038504219775007
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.16175621576145838,
-            "importance": 0.16175621576145838
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": 0.058555054165924506,
-            "importance": 0.058555054165924506
-          },
-          "home_momentum": {
-            "shap_value": 0.01879242084609473,
-            "importance": 0.01879242084609473
-          },
-          "away_momentum": {
-            "shap_value": -0.20297312193973496,
-            "importance": 0.20297312193973496
-          },
-          "momentum_advantage": {
-            "shap_value": -0.2529201208713485,
-            "importance": 0.2529201208713485
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.4337155514597101,
-            "importance": 0.4337155514597101
-          },
-          "away_opponent_strength": {
-            "shap_value": -0.1023588337246779,
-            "importance": 0.1023588337246779
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.20101534583317104,
-            "importance": 0.20101534583317104
-          },
-          "week_normalized": {
-            "shap_value": 0.005625004470769,
-            "importance": 0.005625004470769
-          },
-          "is_early_season": {
-            "shap_value": 0.039158298137044766,
-            "importance": 0.039158298137044766
-          },
-          "is_mid_season": {
-            "shap_value": 0.020479362124592625,
-            "importance": 0.020479362124592625
-          },
-          "is_late_season": {
-            "shap_value": -0.007399988572187794,
-            "importance": 0.007399988572187794
-          },
-          "h2h_home_win_rate": {
-            "shap_value": 0.01632653099892799,
-            "importance": 0.01632653099892799
-          },
-          "h2h_games_played": {
-            "shap_value": -0.1265151952972414,
-            "importance": 0.1265151952972414
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.5592740221913283,
-            "importance": 0.5592740221913283
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.277449492688457,
-            "importance": 0.277449492688457
-          },
-          "consistency_advantage": {
-            "shap_value": 0.08384934038970926,
-            "importance": 0.08384934038970926
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.30103959912651534,
-            "importance": 0.30103959912651534
-          },
-          "away_scoring_trend": {
-            "shap_value": -0.03110421571153445,
-            "importance": 0.03110421571153445
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.2664166354810623,
-            "importance": 0.2664166354810623
-          },
-          "home_yards_per_play": {
-            "shap_value": -0.22272269839927922,
-            "importance": 0.22272269839927922
-          },
-          "away_yards_per_play": {
-            "shap_value": 0.25881669559094617,
-            "importance": 0.25881669559094617
-          },
-          "home_explosive_rate": {
-            "shap_value": -0.1473125790311832,
-            "importance": 0.1473125790311832
-          },
-          "away_explosive_rate": {
-            "shap_value": -0.006133359592708985,
-            "importance": 0.006133359592708985
-          },
-          "home_third_down_success": {
-            "shap_value": -0.17603749528363863,
-            "importance": 0.17603749528363863
-          },
-          "away_third_down_success": {
-            "shap_value": 0.23585019959597048,
-            "importance": 0.23585019959597048
-          },
-          "home_red_zone_td": {
-            "shap_value": -0.22606215728264942,
-            "importance": 0.22606215728264942
-          },
-          "away_red_zone_td": {
-            "shap_value": 0.10566339606879865,
-            "importance": 0.10566339606879865
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.21926550867041947,
-            "importance": 0.21926550867041947
-          },
-          "home_team_tier": {
-            "shap_value": 0.33105065705976133,
-            "importance": 0.33105065705976133
-          },
-          "away_team_tier": {
-            "shap_value": -0.2735361240468268,
-            "importance": 0.2735361240468268
-          },
-          "tier_matchup": {
-            "shap_value": -0.07338560399641994,
-            "importance": 0.07338560399641994
-          },
-          "home_form_pca1": {
-            "shap_value": 0.09953353687766552,
-            "importance": 0.09953353687766552
-          },
-          "home_form_pca2": {
-            "shap_value": -0.28566470859918364,
-            "importance": 0.28566470859918364
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.31907437728440075,
-            "importance": 0.31907437728440075
-          },
-          "away_travel_miles_21d": {
-            "shap_value": -0.04838751623849589,
-            "importance": 0.04838751623849589
-          },
-          "home_back_to_back_away": {
-            "shap_value": 0.0052676042874009,
-            "importance": 0.0052676042874009
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.1022467901226095,
-            "importance": 0.1022467901226095
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.0001466311425974709,
-            "importance": 0.0001466311425974709
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.07396999113589948,
-            "importance": 0.07396999113589948
-          },
-          "travel_advantage": {
-            "shap_value": 0.014807785316809614,
-            "importance": 0.014807785316809614
-          },
-          "home_qb_continuity": {
-            "shap_value": 0.1332721009802027,
-            "importance": 0.1332721009802027
-          },
-          "away_qb_continuity": {
-            "shap_value": 0.02499827442209508,
-            "importance": 0.02499827442209508
-          },
-          "home_ol_continuity": {
-            "shap_value": 0.020588387510794063,
-            "importance": 0.020588387510794063
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.35480343537954384,
-            "importance": 0.35480343537954384
-          },
-          "home_qb_change_flag": {
-            "shap_value": 0.0004081637927447446,
-            "importance": 0.0004081637927447446
-          },
-          "away_qb_change_flag": {
-            "shap_value": -0.007778602687976672,
-            "importance": 0.007778602687976672
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.0368514898513807,
-            "importance": 0.0368514898513807
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": -0.07687392025701996,
-            "importance": 0.07687392025701996
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": -0.034119073614760964,
-            "importance": 0.034119073614760964
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.10847164752263037,
-            "importance": 0.10847164752263037
-          },
-          "home_coach_aggression": {
-            "shap_value": 1.0349703050147845,
-            "importance": 1.0349703050147845
-          },
-          "away_coach_aggression": {
-            "shap_value": -0.04406567352657305,
-            "importance": 0.04406567352657305
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": -0.0003417374475657198,
-            "importance": 0.0003417374475657198
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.01580934624863545,
-            "importance": 0.01580934624863545
-          },
-          "market_movement_units": {
-            "shap_value": -0.135313407880533,
-            "importance": 0.135313407880533
-          },
-          "market_closing_line": {
-            "shap_value": 0.30414021222561727,
-            "importance": 0.30414021222561727
-          },
-          "model_market_divergence": {
-            "shap_value": 0.36035227937992204,
-            "importance": 0.36035227937992204
-          },
-          "prediction_confidence": {
-            "shap_value": 0.19641038424578547,
-            "importance": 0.19641038424578547
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 1.0349703050147845,
-            "importance": 1.0349703050147845,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.5592740221913283,
-            "importance": 0.5592740221913283,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.4337155514597101,
-            "importance": 0.4337155514597101,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_diff_trend",
-            "shap_value": 0.4063638451763817,
-            "importance": 0.4063638451763817,
-            "direction": "increases"
-          },
-          {
-            "feature": "model_market_divergence",
-            "shap_value": 0.36035227937992204,
-            "importance": 0.36035227937992204,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_ol_continuity",
-            "shap_value": -0.35480343537954384,
-            "importance": 0.35480343537954384,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_team_tier",
-            "shap_value": 0.33105065705976133,
-            "importance": 0.33105065705976133,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_travel_miles_21d",
-            "shap_value": 0.31907437728440075,
-            "importance": 0.31907437728440075,
-            "direction": "increases"
-          },
-          {
-            "feature": "market_closing_line",
-            "shap_value": 0.30414021222561727,
-            "importance": 0.30414021222561727,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_scoring_trend",
-            "shap_value": -0.30103959912651534,
-            "importance": 0.30103959912651534,
-            "direction": "decreases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "New York Giants",
-      "home_team": "Indianapolis Colts",
-      "predicted_spread": 3.46,
-      "predicted_winner": "Indianapolis Colts",
-      "confidence_score": 0.669,
-      "is_high_confidence": 0,
-      "vegas_spread": 4.5,
-      "model_market_divergence": 1.04,
-      "market_movement": -9.0,
-      "game_time": "06:00 PM",
-      "shap_explanation": {
-        "shap_values": [
-          0.018878229156865593,
-          0.21596132858939995,
-          0.47411882280435264,
-          0.41668752198495385,
-          -0.00415217029310952,
-          0.25393652540903305,
-          -0.22215299617405151,
-          -1.1105146503250976,
-          -0.12431034203625935,
-          0.0,
-          -0.09658715392271006,
-          0.19287310508945893,
-          0.14570834553072984,
-          0.09027198945925473,
-          0.06672052570927804,
-          0.024116945471390636,
-          -0.1947820374167044,
-          -0.3320257234211638,
-          0.4888650968752812,
-          -0.21260146674836222,
-          -0.11627840206899535,
-          0.004255364151151753,
-          0.03500771703162173,
-          0.020085355775067912,
-          0.00021317437111974868,
-          0.01182467798738024,
-          -0.12684293061114674,
-          -0.5506856043488239,
-          0.16658937495000548,
-          -0.0205260851458587,
-          -0.26682497085854096,
-          -0.042396245997958104,
-          -0.35487837878162365,
-          -0.17297019524410637,
-          0.1831594040528696,
-          -0.19746424167172733,
-          -0.028130585671127476,
-          -0.04417648479165223,
-          -0.035515766532224685,
-          -0.26573738517405215,
-          0.08650930507025649,
-          -0.17321874997688858,
-          0.28472956273494676,
-          -0.2248257972902968,
-          -0.12912396408718899,
-          0.17330629000274997,
-          -0.22719038972818706,
-          0.370979144107132,
-          -0.043677266270992735,
-          -0.017267373053800838,
-          0.11529854743543083,
-          0.0001466311425974709,
-          0.07018354029552637,
-          0.054250619778647785,
-          -0.016430623205181974,
-          -0.031628885797216955,
-          -0.018498683028304867,
-          -0.4293813221147522,
-          0.0004081637927447446,
-          -0.0050464558818930525,
-          0.08144689224837406,
-          -0.04417092463571947,
-          -0.09325866053284812,
-          -0.10586122289401119,
-          1.1543413670444176,
-          -0.03261714497405819,
-          -0.006508576019634802,
-          -0.0003417374475657198,
-          0.10953439055301174,
-          -0.12072195334593004,
-          0.21021533946611726,
-          0.47877429920422626,
-          0.19049640667740397,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": 0.018878229156865593,
-            "importance": 0.018878229156865593
-          },
-          "away_avg_points_L5": {
-            "shap_value": 0.21596132858939995,
-            "importance": 0.21596132858939995
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": 0.47411882280435264,
-            "importance": 0.47411882280435264
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": 0.41668752198495385,
-            "importance": 0.41668752198495385
-          },
-          "home_win_rate_L5": {
-            "shap_value": -0.00415217029310952,
-            "importance": 0.00415217029310952
-          },
-          "away_win_rate_L5": {
-            "shap_value": 0.25393652540903305,
-            "importance": 0.25393652540903305
-          },
-          "home_diff_trend": {
-            "shap_value": -0.22215299617405151,
-            "importance": 0.22215299617405151
-          },
-          "away_diff_trend": {
-            "shap_value": -1.1105146503250976,
-            "importance": 1.1105146503250976
-          },
-          "point_spread_estimate": {
-            "shap_value": -0.12431034203625935,
-            "importance": 0.12431034203625935
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": -0.09658715392271006,
-            "importance": 0.09658715392271006
-          },
-          "week": {
-            "shap_value": 0.19287310508945893,
-            "importance": 0.19287310508945893
-          },
-          "is_division_game": {
-            "shap_value": 0.14570834553072984,
-            "importance": 0.14570834553072984
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.09027198945925473,
-            "importance": 0.09027198945925473
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": 0.06672052570927804,
-            "importance": 0.06672052570927804
-          },
-          "home_momentum": {
-            "shap_value": 0.024116945471390636,
-            "importance": 0.024116945471390636
-          },
-          "away_momentum": {
-            "shap_value": -0.1947820374167044,
-            "importance": 0.1947820374167044
-          },
-          "momentum_advantage": {
-            "shap_value": -0.3320257234211638,
-            "importance": 0.3320257234211638
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.4888650968752812,
-            "importance": 0.4888650968752812
-          },
-          "away_opponent_strength": {
-            "shap_value": -0.21260146674836222,
-            "importance": 0.21260146674836222
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.11627840206899535,
-            "importance": 0.11627840206899535
-          },
-          "week_normalized": {
-            "shap_value": 0.004255364151151753,
-            "importance": 0.004255364151151753
-          },
-          "is_early_season": {
-            "shap_value": 0.03500771703162173,
-            "importance": 0.03500771703162173
-          },
-          "is_mid_season": {
-            "shap_value": 0.020085355775067912,
-            "importance": 0.020085355775067912
-          },
-          "is_late_season": {
-            "shap_value": 0.00021317437111974868,
-            "importance": 0.00021317437111974868
-          },
-          "h2h_home_win_rate": {
-            "shap_value": 0.01182467798738024,
-            "importance": 0.01182467798738024
-          },
-          "h2h_games_played": {
-            "shap_value": -0.12684293061114674,
-            "importance": 0.12684293061114674
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.5506856043488239,
-            "importance": 0.5506856043488239
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.16658937495000548,
-            "importance": 0.16658937495000548
-          },
-          "consistency_advantage": {
-            "shap_value": -0.0205260851458587,
-            "importance": 0.0205260851458587
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.26682497085854096,
-            "importance": 0.26682497085854096
-          },
-          "away_scoring_trend": {
-            "shap_value": -0.042396245997958104,
-            "importance": 0.042396245997958104
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.35487837878162365,
-            "importance": 0.35487837878162365
-          },
-          "home_yards_per_play": {
-            "shap_value": -0.17297019524410637,
-            "importance": 0.17297019524410637
-          },
-          "away_yards_per_play": {
-            "shap_value": 0.1831594040528696,
-            "importance": 0.1831594040528696
-          },
-          "home_explosive_rate": {
-            "shap_value": -0.19746424167172733,
-            "importance": 0.19746424167172733
-          },
-          "away_explosive_rate": {
-            "shap_value": -0.028130585671127476,
-            "importance": 0.028130585671127476
-          },
-          "home_third_down_success": {
-            "shap_value": -0.04417648479165223,
-            "importance": 0.04417648479165223
-          },
-          "away_third_down_success": {
-            "shap_value": -0.035515766532224685,
-            "importance": 0.035515766532224685
-          },
-          "home_red_zone_td": {
-            "shap_value": -0.26573738517405215,
-            "importance": 0.26573738517405215
-          },
-          "away_red_zone_td": {
-            "shap_value": 0.08650930507025649,
-            "importance": 0.08650930507025649
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.17321874997688858,
-            "importance": 0.17321874997688858
-          },
-          "home_team_tier": {
-            "shap_value": 0.28472956273494676,
-            "importance": 0.28472956273494676
-          },
-          "away_team_tier": {
-            "shap_value": -0.2248257972902968,
-            "importance": 0.2248257972902968
-          },
-          "tier_matchup": {
-            "shap_value": -0.12912396408718899,
-            "importance": 0.12912396408718899
-          },
-          "home_form_pca1": {
-            "shap_value": 0.17330629000274997,
-            "importance": 0.17330629000274997
-          },
-          "home_form_pca2": {
-            "shap_value": -0.22719038972818706,
-            "importance": 0.22719038972818706
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.370979144107132,
-            "importance": 0.370979144107132
-          },
-          "away_travel_miles_21d": {
-            "shap_value": -0.043677266270992735,
-            "importance": 0.043677266270992735
-          },
-          "home_back_to_back_away": {
-            "shap_value": -0.017267373053800838,
-            "importance": 0.017267373053800838
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.11529854743543083,
-            "importance": 0.11529854743543083
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.0001466311425974709,
-            "importance": 0.0001466311425974709
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.07018354029552637,
-            "importance": 0.07018354029552637
-          },
-          "travel_advantage": {
-            "shap_value": 0.054250619778647785,
-            "importance": 0.054250619778647785
-          },
-          "home_qb_continuity": {
-            "shap_value": -0.016430623205181974,
-            "importance": 0.016430623205181974
-          },
-          "away_qb_continuity": {
-            "shap_value": -0.031628885797216955,
-            "importance": 0.031628885797216955
-          },
-          "home_ol_continuity": {
-            "shap_value": -0.018498683028304867,
-            "importance": 0.018498683028304867
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.4293813221147522,
-            "importance": 0.4293813221147522
-          },
-          "home_qb_change_flag": {
-            "shap_value": 0.0004081637927447446,
-            "importance": 0.0004081637927447446
-          },
-          "away_qb_change_flag": {
-            "shap_value": -0.0050464558818930525,
-            "importance": 0.0050464558818930525
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.08144689224837406,
-            "importance": 0.08144689224837406
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": -0.04417092463571947,
-            "importance": 0.04417092463571947
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": -0.09325866053284812,
-            "importance": 0.09325866053284812
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.10586122289401119,
-            "importance": 0.10586122289401119
-          },
-          "home_coach_aggression": {
-            "shap_value": 1.1543413670444176,
-            "importance": 1.1543413670444176
-          },
-          "away_coach_aggression": {
-            "shap_value": -0.03261714497405819,
-            "importance": 0.03261714497405819
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": -0.0003417374475657198,
-            "importance": 0.0003417374475657198
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.10953439055301174,
-            "importance": 0.10953439055301174
-          },
-          "market_movement_units": {
-            "shap_value": -0.12072195334593004,
-            "importance": 0.12072195334593004
-          },
-          "market_closing_line": {
-            "shap_value": 0.21021533946611726,
-            "importance": 0.21021533946611726
-          },
-          "model_market_divergence": {
-            "shap_value": 0.47877429920422626,
-            "importance": 0.47877429920422626
-          },
-          "prediction_confidence": {
-            "shap_value": 0.19049640667740397,
-            "importance": 0.19049640667740397
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 1.1543413670444176,
-            "importance": 1.1543413670444176,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_diff_trend",
-            "shap_value": -1.1105146503250976,
-            "importance": 1.1105146503250976,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.5506856043488239,
-            "importance": 0.5506856043488239,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.4888650968752812,
-            "importance": 0.4888650968752812,
-            "direction": "increases"
-          },
-          {
-            "feature": "model_market_divergence",
-            "shap_value": 0.47877429920422626,
-            "importance": 0.47877429920422626,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_avg_allowed_L5",
-            "shap_value": 0.47411882280435264,
-            "importance": 0.47411882280435264,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_ol_continuity",
-            "shap_value": -0.4293813221147522,
-            "importance": 0.4293813221147522,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_avg_allowed_L5",
-            "shap_value": 0.41668752198495385,
-            "importance": 0.41668752198495385,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_travel_miles_21d",
-            "shap_value": 0.370979144107132,
-            "importance": 0.370979144107132,
-            "direction": "increases"
-          },
-          {
-            "feature": "scoring_trend_advantage",
-            "shap_value": -0.35487837878162365,
-            "importance": 0.35487837878162365,
-            "direction": "decreases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "Tennessee Titans",
-      "home_team": "Jacksonville Jaguars",
-      "predicted_spread": 0.66,
-      "predicted_winner": "Jacksonville Jaguars",
-      "confidence_score": 0.668,
-      "is_high_confidence": 0,
-      "vegas_spread": -13.5,
-      "model_market_divergence": 14.16,
-      "market_movement": 27.0,
-      "game_time": "06:00 PM",
-      "shap_explanation": {
-        "shap_values": [
-          0.07994285868429017,
-          0.2359373420894076,
-          -0.0422555396697819,
-          0.6641578006707488,
-          0.052875760249453375,
-          0.07059295989836528,
-          -0.12481040738977953,
-          -0.9423975661734622,
-          0.2489901430258057,
-          0.0,
-          -0.04158185998401649,
-          0.12341506158138714,
-          -0.3420734560654249,
-          0.121048150693012,
-          -0.03834560510210508,
-          -0.04838885498285322,
-          0.0014389432059492436,
-          -0.27838241247052925,
-          0.5388797884488299,
-          -0.17394321404259358,
-          -0.23477545935963356,
-          0.057201406620392845,
-          0.025992428007521086,
-          0.019098078466399784,
-          -0.0017445935936984825,
-          0.036062415153514354,
-          -0.12341359599344998,
-          -0.8972792955260879,
-          0.3824023059755369,
-          0.13505809807397953,
-          -0.25766272912486954,
-          0.015271345120410373,
-          -0.41622505374537416,
-          -0.030182387345311524,
-          0.2674736947809492,
-          0.04644560087187273,
-          0.024186813978144244,
-          -0.010928796952967765,
-          -0.019755659906350045,
-          -0.27736975334943054,
-          0.03511166706440193,
-          -0.21713603758556693,
-          -0.022664989997906736,
-          -0.5817178383276178,
-          -0.04167695850458416,
-          0.22819742407502644,
-          -0.3691807297222076,
-          0.2970853577157058,
-          0.16621763438494327,
-          0.04754722535417386,
-          0.06601843725920517,
-          0.00019906140282273553,
-          0.06874557858305945,
-          0.056258881876699786,
-          -0.05894850530909764,
-          -0.3038458001151973,
-          -0.17822535539508125,
-          -0.3632819256034696,
+          0.04958062342533023,
+          0.04687271844368293,
+          0.10047094716200956,
+          -0.08149626248314505,
+          -0.10343027031285942,
+          -0.43092927047440127,
           0.0016044339354266413,
           -0.011806180741041316,
-          0.11825030221139635,
-          -0.13122386263902258,
-          -0.05914001798543154,
-          -0.19706766233230189,
-          0.7104806257014286,
-          -0.024791762996117656,
+          0.07470745071928447,
+          -0.10029943856544349,
+          -0.04712587285180575,
+          -0.12653621722727537,
+          0.8500116441666178,
+          -0.02178594656246162,
           -0.006508576019634802,
           0.00025881563266011654,
-          0.09380648369251872,
-          -0.23747796890829037,
-          -0.806945308965643,
-          0.34611110615931123,
-          -0.19774641069740795,
+          0.06965985067259155,
+          0.009133341294470375,
+          0.12901309594637084,
+          0.48020488430895397,
+          0.3007710074780934,
           0.0
         ],
         "feature_importance": {
           "home_avg_points_L5": {
-            "shap_value": 0.07994285868429017,
-            "importance": 0.07994285868429017
+            "shap_value": -0.1802307037313531,
+            "importance": 0.1802307037313531
           },
           "away_avg_points_L5": {
-            "shap_value": 0.2359373420894076,
-            "importance": 0.2359373420894076
+            "shap_value": 0.012386877719582117,
+            "importance": 0.012386877719582117
           },
           "home_avg_allowed_L5": {
-            "shap_value": -0.0422555396697819,
-            "importance": 0.0422555396697819
+            "shap_value": -0.14176217365050547,
+            "importance": 0.14176217365050547
           },
           "away_avg_allowed_L5": {
-            "shap_value": 0.6641578006707488,
-            "importance": 0.6641578006707488
+            "shap_value": 0.46508618652494876,
+            "importance": 0.46508618652494876
           },
           "home_win_rate_L5": {
-            "shap_value": 0.052875760249453375,
-            "importance": 0.052875760249453375
+            "shap_value": 0.08661815514417867,
+            "importance": 0.08661815514417867
           },
           "away_win_rate_L5": {
-            "shap_value": 0.07059295989836528,
-            "importance": 0.07059295989836528
+            "shap_value": 0.17059041151031806,
+            "importance": 0.17059041151031806
           },
           "home_diff_trend": {
-            "shap_value": -0.12481040738977953,
-            "importance": 0.12481040738977953
+            "shap_value": -0.511934195365365,
+            "importance": 0.511934195365365
           },
           "away_diff_trend": {
-            "shap_value": -0.9423975661734622,
-            "importance": 0.9423975661734622
+            "shap_value": -0.8726158055581509,
+            "importance": 0.8726158055581509
           },
           "point_spread_estimate": {
-            "shap_value": 0.2489901430258057,
-            "importance": 0.2489901430258057
+            "shap_value": 0.07281876123928946,
+            "importance": 0.07281876123928946
           },
           "home_advantage": {
             "shap_value": 0.0,
             "importance": 0.0
           },
           "rest_advantage": {
-            "shap_value": -0.04158185998401649,
-            "importance": 0.04158185998401649
+            "shap_value": -0.02601552509411107,
+            "importance": 0.02601552509411107
           },
           "week": {
-            "shap_value": 0.12341506158138714,
-            "importance": 0.12341506158138714
+            "shap_value": 0.06551701176185531,
+            "importance": 0.06551701176185531
           },
           "is_division_game": {
-            "shap_value": -0.3420734560654249,
-            "importance": 0.3420734560654249
+            "shap_value": -0.20910098760850573,
+            "importance": 0.20910098760850573
           },
           "home_team_home_advantage": {
-            "shap_value": 0.121048150693012,
-            "importance": 0.121048150693012
+            "shap_value": 0.1758645401080263,
+            "importance": 0.1758645401080263
           },
           "away_team_away_disadvantage": {
-            "shap_value": -0.03834560510210508,
-            "importance": 0.03834560510210508
+            "shap_value": -0.005798613373087846,
+            "importance": 0.005798613373087846
           },
           "home_momentum": {
-            "shap_value": -0.04838885498285322,
-            "importance": 0.04838885498285322
+            "shap_value": -0.017947569414485543,
+            "importance": 0.017947569414485543
           },
           "away_momentum": {
-            "shap_value": 0.0014389432059492436,
-            "importance": 0.0014389432059492436
+            "shap_value": -0.1367901135931612,
+            "importance": 0.1367901135931612
           },
           "momentum_advantage": {
-            "shap_value": -0.27838241247052925,
-            "importance": 0.27838241247052925
+            "shap_value": -0.23078216355719883,
+            "importance": 0.23078216355719883
           },
           "home_opponent_strength": {
-            "shap_value": 0.5388797884488299,
-            "importance": 0.5388797884488299
+            "shap_value": 0.4428380504124992,
+            "importance": 0.4428380504124992
           },
           "away_opponent_strength": {
-            "shap_value": -0.17394321404259358,
-            "importance": 0.17394321404259358
+            "shap_value": 0.009709062869587441,
+            "importance": 0.009709062869587441
           },
           "opponent_strength_diff": {
-            "shap_value": -0.23477545935963356,
-            "importance": 0.23477545935963356
+            "shap_value": -0.3517695998147361,
+            "importance": 0.3517695998147361
           },
           "week_normalized": {
-            "shap_value": 0.057201406620392845,
-            "importance": 0.057201406620392845
+            "shap_value": 0.0026661633917728976,
+            "importance": 0.0026661633917728976
           },
           "is_early_season": {
-            "shap_value": 0.025992428007521086,
-            "importance": 0.025992428007521086
+            "shap_value": 0.054099307602009504,
+            "importance": 0.054099307602009504
           },
           "is_mid_season": {
-            "shap_value": 0.019098078466399784,
-            "importance": 0.019098078466399784
+            "shap_value": 0.04112344044681322,
+            "importance": 0.04112344044681322
           },
           "is_late_season": {
-            "shap_value": -0.0017445935936984825,
-            "importance": 0.0017445935936984825
+            "shap_value": -0.0018639765505668038,
+            "importance": 0.0018639765505668038
           },
           "h2h_home_win_rate": {
-            "shap_value": 0.036062415153514354,
-            "importance": 0.036062415153514354
+            "shap_value": 0.017311876435191317,
+            "importance": 0.017311876435191317
           },
           "h2h_games_played": {
-            "shap_value": -0.12341359599344998,
-            "importance": 0.12341359599344998
+            "shap_value": -0.11736786273918398,
+            "importance": 0.11736786273918398
           },
           "home_point_diff_variance": {
-            "shap_value": -0.8972792955260879,
-            "importance": 0.8972792955260879
+            "shap_value": -0.9085863233765886,
+            "importance": 0.9085863233765886
           },
           "away_point_diff_variance": {
-            "shap_value": 0.3824023059755369,
-            "importance": 0.3824023059755369
+            "shap_value": 0.4595800271153226,
+            "importance": 0.4595800271153226
           },
           "consistency_advantage": {
-            "shap_value": 0.13505809807397953,
-            "importance": 0.13505809807397953
+            "shap_value": 0.024974770320625908,
+            "importance": 0.024974770320625908
           },
           "home_scoring_trend": {
-            "shap_value": -0.25766272912486954,
-            "importance": 0.25766272912486954
+            "shap_value": -0.3260245234949838,
+            "importance": 0.3260245234949838
           },
           "away_scoring_trend": {
-            "shap_value": 0.015271345120410373,
-            "importance": 0.015271345120410373
+            "shap_value": -0.020402322715140215,
+            "importance": 0.020402322715140215
           },
           "scoring_trend_advantage": {
-            "shap_value": -0.41622505374537416,
-            "importance": 0.41622505374537416
+            "shap_value": -0.3596066889664665,
+            "importance": 0.3596066889664665
           },
           "home_yards_per_play": {
-            "shap_value": -0.030182387345311524,
-            "importance": 0.030182387345311524
+            "shap_value": -0.0002842041813389784,
+            "importance": 0.0002842041813389784
           },
           "away_yards_per_play": {
-            "shap_value": 0.2674736947809492,
-            "importance": 0.2674736947809492
+            "shap_value": 0.3360842009332062,
+            "importance": 0.3360842009332062
           },
           "home_explosive_rate": {
-            "shap_value": 0.04644560087187273,
-            "importance": 0.04644560087187273
+            "shap_value": -0.13546501462311128,
+            "importance": 0.13546501462311128
           },
           "away_explosive_rate": {
-            "shap_value": 0.024186813978144244,
-            "importance": 0.024186813978144244
+            "shap_value": -0.10209106153855828,
+            "importance": 0.10209106153855828
           },
           "home_third_down_success": {
-            "shap_value": -0.010928796952967765,
-            "importance": 0.010928796952967765
+            "shap_value": -0.04484184765131829,
+            "importance": 0.04484184765131829
           },
           "away_third_down_success": {
-            "shap_value": -0.019755659906350045,
-            "importance": 0.019755659906350045
+            "shap_value": -0.04969818570952043,
+            "importance": 0.04969818570952043
           },
           "home_red_zone_td": {
-            "shap_value": -0.27736975334943054,
-            "importance": 0.27736975334943054
+            "shap_value": -0.24041725902441613,
+            "importance": 0.24041725902441613
           },
           "away_red_zone_td": {
-            "shap_value": 0.03511166706440193,
-            "importance": 0.03511166706440193
+            "shap_value": -0.1647326929076371,
+            "importance": 0.1647326929076371
           },
           "efficiency_advantage": {
-            "shap_value": -0.21713603758556693,
-            "importance": 0.21713603758556693
+            "shap_value": -0.22997745085435092,
+            "importance": 0.22997745085435092
           },
           "home_team_tier": {
-            "shap_value": -0.022664989997906736,
-            "importance": 0.022664989997906736
+            "shap_value": 0.27746805920890266,
+            "importance": 0.27746805920890266
           },
           "away_team_tier": {
-            "shap_value": -0.5817178383276178,
-            "importance": 0.5817178383276178
+            "shap_value": -0.29397829476687093,
+            "importance": 0.29397829476687093
           },
           "tier_matchup": {
-            "shap_value": -0.04167695850458416,
-            "importance": 0.04167695850458416
+            "shap_value": -0.10283662276465509,
+            "importance": 0.10283662276465509
           },
           "home_form_pca1": {
-            "shap_value": 0.22819742407502644,
-            "importance": 0.22819742407502644
+            "shap_value": 0.08622563673131495,
+            "importance": 0.08622563673131495
           },
           "home_form_pca2": {
-            "shap_value": -0.3691807297222076,
-            "importance": 0.3691807297222076
+            "shap_value": -0.30960756700382247,
+            "importance": 0.30960756700382247
           },
           "home_travel_miles_21d": {
-            "shap_value": 0.2970853577157058,
-            "importance": 0.2970853577157058
+            "shap_value": 0.3042646640725107,
+            "importance": 0.3042646640725107
           },
           "away_travel_miles_21d": {
-            "shap_value": 0.16621763438494327,
-            "importance": 0.16621763438494327
+            "shap_value": 0.0035924980748677626,
+            "importance": 0.0035924980748677626
           },
           "home_back_to_back_away": {
-            "shap_value": 0.04754722535417386,
-            "importance": 0.04754722535417386
+            "shap_value": 0.017444584101322106,
+            "importance": 0.017444584101322106
           },
           "away_back_to_back_away": {
-            "shap_value": 0.06601843725920517,
-            "importance": 0.06601843725920517
+            "shap_value": 0.0887729552018176,
+            "importance": 0.0887729552018176
           },
           "home_after_long_trip": {
-            "shap_value": 0.00019906140282273553,
-            "importance": 0.00019906140282273553
+            "shap_value": 0.0001466311425974709,
+            "importance": 0.0001466311425974709
           },
           "away_timezone_disadvantage": {
-            "shap_value": 0.06874557858305945,
-            "importance": 0.06874557858305945
+            "shap_value": 0.04958062342533023,
+            "importance": 0.04958062342533023
           },
           "travel_advantage": {
-            "shap_value": 0.056258881876699786,
-            "importance": 0.056258881876699786
+            "shap_value": 0.04687271844368293,
+            "importance": 0.04687271844368293
           },
           "home_qb_continuity": {
-            "shap_value": -0.05894850530909764,
-            "importance": 0.05894850530909764
+            "shap_value": 0.10047094716200956,
+            "importance": 0.10047094716200956
           },
           "away_qb_continuity": {
-            "shap_value": -0.3038458001151973,
-            "importance": 0.3038458001151973
+            "shap_value": -0.08149626248314505,
+            "importance": 0.08149626248314505
           },
           "home_ol_continuity": {
-            "shap_value": -0.17822535539508125,
-            "importance": 0.17822535539508125
+            "shap_value": -0.10343027031285942,
+            "importance": 0.10343027031285942
           },
           "away_ol_continuity": {
-            "shap_value": -0.3632819256034696,
-            "importance": 0.3632819256034696
+            "shap_value": -0.43092927047440127,
+            "importance": 0.43092927047440127
           },
           "home_qb_change_flag": {
             "shap_value": 0.0016044339354266413,
@@ -3057,28 +333,28 @@
             "importance": 0.011806180741041316
           },
           "qb_continuity_advantage": {
-            "shap_value": 0.11825030221139635,
-            "importance": 0.11825030221139635
+            "shap_value": 0.07470745071928447,
+            "importance": 0.07470745071928447
           },
           "home_4th_quarter_perf": {
-            "shap_value": -0.13122386263902258,
-            "importance": 0.13122386263902258
+            "shap_value": -0.10029943856544349,
+            "importance": 0.10029943856544349
           },
           "away_4th_quarter_perf": {
-            "shap_value": -0.05914001798543154,
-            "importance": 0.05914001798543154
+            "shap_value": -0.04712587285180575,
+            "importance": 0.04712587285180575
           },
           "fourth_quarter_advantage": {
-            "shap_value": -0.19706766233230189,
-            "importance": 0.19706766233230189
+            "shap_value": -0.12653621722727537,
+            "importance": 0.12653621722727537
           },
           "home_coach_aggression": {
-            "shap_value": 0.7104806257014286,
-            "importance": 0.7104806257014286
+            "shap_value": 0.8500116441666178,
+            "importance": 0.8500116441666178
           },
           "away_coach_aggression": {
-            "shap_value": -0.024791762996117656,
-            "importance": 0.024791762996117656
+            "shap_value": -0.02178594656246162,
+            "importance": 0.02178594656246162
           },
           "home_adjustment_delta": {
             "shap_value": -0.006508576019634802,
@@ -3089,478 +365,24 @@
             "importance": 0.00025881563266011654
           },
           "coaching_aggression_diff": {
-            "shap_value": 0.09380648369251872,
-            "importance": 0.09380648369251872
+            "shap_value": 0.06965985067259155,
+            "importance": 0.06965985067259155
           },
           "market_movement_units": {
-            "shap_value": -0.23747796890829037,
-            "importance": 0.23747796890829037
+            "shap_value": 0.009133341294470375,
+            "importance": 0.009133341294470375
           },
           "market_closing_line": {
-            "shap_value": -0.806945308965643,
-            "importance": 0.806945308965643
+            "shap_value": 0.12901309594637084,
+            "importance": 0.12901309594637084
           },
           "model_market_divergence": {
-            "shap_value": 0.34611110615931123,
-            "importance": 0.34611110615931123
+            "shap_value": 0.48020488430895397,
+            "importance": 0.48020488430895397
           },
           "prediction_confidence": {
-            "shap_value": -0.19774641069740795,
-            "importance": 0.19774641069740795
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "away_diff_trend",
-            "shap_value": -0.9423975661734622,
-            "importance": 0.9423975661734622,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.8972792955260879,
-            "importance": 0.8972792955260879,
-            "direction": "decreases"
-          },
-          {
-            "feature": "market_closing_line",
-            "shap_value": -0.806945308965643,
-            "importance": 0.806945308965643,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 0.7104806257014286,
-            "importance": 0.7104806257014286,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_avg_allowed_L5",
-            "shap_value": 0.6641578006707488,
-            "importance": 0.6641578006707488,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_team_tier",
-            "shap_value": -0.5817178383276178,
-            "importance": 0.5817178383276178,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.5388797884488299,
-            "importance": 0.5388797884488299,
-            "direction": "increases"
-          },
-          {
-            "feature": "scoring_trend_advantage",
-            "shap_value": -0.41622505374537416,
-            "importance": 0.41622505374537416,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_point_diff_variance",
-            "shap_value": 0.3824023059755369,
-            "importance": 0.3824023059755369,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_form_pca2",
-            "shap_value": -0.3691807297222076,
-            "importance": 0.3691807297222076,
-            "direction": "decreases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "New York Jets",
-      "home_team": "Miami Dolphins",
-      "predicted_spread": 1.76,
-      "predicted_winner": "Miami Dolphins",
-      "confidence_score": 0.66,
-      "is_high_confidence": 0,
-      "vegas_spread": 6.0,
-      "model_market_divergence": 4.24,
-      "market_movement": -12.0,
-      "game_time": "06:00 PM",
-      "shap_explanation": {
-        "shap_values": [
-          0.057512887935378634,
-          0.08004523236916157,
-          -0.24158754603184562,
-          0.5389556468191051,
-          -0.02748819884031036,
-          0.14284581467308727,
-          0.337574256303146,
-          -0.89882406195238,
-          -0.047785375072509524,
-          0.0,
-          -0.05365759262441003,
-          0.1757923734774033,
-          -0.28342061084730164,
-          0.11988229470012118,
-          0.06157745911578445,
-          -0.00040666114781856777,
-          -0.15620498943527963,
-          -0.2366789967249965,
-          0.4947858409093747,
-          0.01467268219270892,
-          -0.2725780193699044,
-          0.0020896556897469056,
-          0.06169228810176719,
-          0.020085355775067912,
-          -0.0017445935936984825,
-          0.02231263978682499,
-          -0.14127952967347512,
-          -0.9817804377687722,
-          0.28715015342916655,
-          0.04466118656296032,
-          -0.28866009416268923,
-          -0.07040838629773453,
-          -0.3849781787671094,
-          -0.06635375736811554,
-          0.3950903190711263,
-          -0.2145306629078975,
-          0.14568856787013856,
-          -0.14485400563160908,
-          0.21844519437254006,
-          -0.32707084728112024,
-          0.1279723081173411,
-          -0.19976900752766816,
-          0.26012314648078644,
-          -0.34574133483695163,
-          -0.08906316931341068,
-          0.1167084468505989,
-          -0.31247054967700594,
-          0.29466588828432694,
-          0.018385197120371687,
-          -0.017369972800115648,
-          0.08124398813608096,
-          0.0001466311425974709,
-          0.06729605367440182,
-          0.019971747851573483,
-          0.07187311481302355,
-          -0.04872731503999873,
-          -0.002812148897581892,
-          -0.42834864859805977,
-          0.0004081637927447446,
-          -0.007778602687976672,
-          0.0977432090967045,
-          -0.0374744535815907,
-          -0.07676393252637695,
-          -0.1367790549737035,
-          0.9222814507152738,
-          0.03015968062627678,
-          -0.006508576019634802,
-          0.00025881563266011654,
-          0.05875199591860792,
-          -0.2361974175464684,
-          0.26949826726202875,
-          0.5048070497268106,
-          0.30933118610957167,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": 0.057512887935378634,
-            "importance": 0.057512887935378634
-          },
-          "away_avg_points_L5": {
-            "shap_value": 0.08004523236916157,
-            "importance": 0.08004523236916157
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": -0.24158754603184562,
-            "importance": 0.24158754603184562
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": 0.5389556468191051,
-            "importance": 0.5389556468191051
-          },
-          "home_win_rate_L5": {
-            "shap_value": -0.02748819884031036,
-            "importance": 0.02748819884031036
-          },
-          "away_win_rate_L5": {
-            "shap_value": 0.14284581467308727,
-            "importance": 0.14284581467308727
-          },
-          "home_diff_trend": {
-            "shap_value": 0.337574256303146,
-            "importance": 0.337574256303146
-          },
-          "away_diff_trend": {
-            "shap_value": -0.89882406195238,
-            "importance": 0.89882406195238
-          },
-          "point_spread_estimate": {
-            "shap_value": -0.047785375072509524,
-            "importance": 0.047785375072509524
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": -0.05365759262441003,
-            "importance": 0.05365759262441003
-          },
-          "week": {
-            "shap_value": 0.1757923734774033,
-            "importance": 0.1757923734774033
-          },
-          "is_division_game": {
-            "shap_value": -0.28342061084730164,
-            "importance": 0.28342061084730164
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.11988229470012118,
-            "importance": 0.11988229470012118
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": 0.06157745911578445,
-            "importance": 0.06157745911578445
-          },
-          "home_momentum": {
-            "shap_value": -0.00040666114781856777,
-            "importance": 0.00040666114781856777
-          },
-          "away_momentum": {
-            "shap_value": -0.15620498943527963,
-            "importance": 0.15620498943527963
-          },
-          "momentum_advantage": {
-            "shap_value": -0.2366789967249965,
-            "importance": 0.2366789967249965
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.4947858409093747,
-            "importance": 0.4947858409093747
-          },
-          "away_opponent_strength": {
-            "shap_value": 0.01467268219270892,
-            "importance": 0.01467268219270892
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.2725780193699044,
-            "importance": 0.2725780193699044
-          },
-          "week_normalized": {
-            "shap_value": 0.0020896556897469056,
-            "importance": 0.0020896556897469056
-          },
-          "is_early_season": {
-            "shap_value": 0.06169228810176719,
-            "importance": 0.06169228810176719
-          },
-          "is_mid_season": {
-            "shap_value": 0.020085355775067912,
-            "importance": 0.020085355775067912
-          },
-          "is_late_season": {
-            "shap_value": -0.0017445935936984825,
-            "importance": 0.0017445935936984825
-          },
-          "h2h_home_win_rate": {
-            "shap_value": 0.02231263978682499,
-            "importance": 0.02231263978682499
-          },
-          "h2h_games_played": {
-            "shap_value": -0.14127952967347512,
-            "importance": 0.14127952967347512
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.9817804377687722,
-            "importance": 0.9817804377687722
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.28715015342916655,
-            "importance": 0.28715015342916655
-          },
-          "consistency_advantage": {
-            "shap_value": 0.04466118656296032,
-            "importance": 0.04466118656296032
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.28866009416268923,
-            "importance": 0.28866009416268923
-          },
-          "away_scoring_trend": {
-            "shap_value": -0.07040838629773453,
-            "importance": 0.07040838629773453
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.3849781787671094,
-            "importance": 0.3849781787671094
-          },
-          "home_yards_per_play": {
-            "shap_value": -0.06635375736811554,
-            "importance": 0.06635375736811554
-          },
-          "away_yards_per_play": {
-            "shap_value": 0.3950903190711263,
-            "importance": 0.3950903190711263
-          },
-          "home_explosive_rate": {
-            "shap_value": -0.2145306629078975,
-            "importance": 0.2145306629078975
-          },
-          "away_explosive_rate": {
-            "shap_value": 0.14568856787013856,
-            "importance": 0.14568856787013856
-          },
-          "home_third_down_success": {
-            "shap_value": -0.14485400563160908,
-            "importance": 0.14485400563160908
-          },
-          "away_third_down_success": {
-            "shap_value": 0.21844519437254006,
-            "importance": 0.21844519437254006
-          },
-          "home_red_zone_td": {
-            "shap_value": -0.32707084728112024,
-            "importance": 0.32707084728112024
-          },
-          "away_red_zone_td": {
-            "shap_value": 0.1279723081173411,
-            "importance": 0.1279723081173411
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.19976900752766816,
-            "importance": 0.19976900752766816
-          },
-          "home_team_tier": {
-            "shap_value": 0.26012314648078644,
-            "importance": 0.26012314648078644
-          },
-          "away_team_tier": {
-            "shap_value": -0.34574133483695163,
-            "importance": 0.34574133483695163
-          },
-          "tier_matchup": {
-            "shap_value": -0.08906316931341068,
-            "importance": 0.08906316931341068
-          },
-          "home_form_pca1": {
-            "shap_value": 0.1167084468505989,
-            "importance": 0.1167084468505989
-          },
-          "home_form_pca2": {
-            "shap_value": -0.31247054967700594,
-            "importance": 0.31247054967700594
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.29466588828432694,
-            "importance": 0.29466588828432694
-          },
-          "away_travel_miles_21d": {
-            "shap_value": 0.018385197120371687,
-            "importance": 0.018385197120371687
-          },
-          "home_back_to_back_away": {
-            "shap_value": -0.017369972800115648,
-            "importance": 0.017369972800115648
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.08124398813608096,
-            "importance": 0.08124398813608096
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.0001466311425974709,
-            "importance": 0.0001466311425974709
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.06729605367440182,
-            "importance": 0.06729605367440182
-          },
-          "travel_advantage": {
-            "shap_value": 0.019971747851573483,
-            "importance": 0.019971747851573483
-          },
-          "home_qb_continuity": {
-            "shap_value": 0.07187311481302355,
-            "importance": 0.07187311481302355
-          },
-          "away_qb_continuity": {
-            "shap_value": -0.04872731503999873,
-            "importance": 0.04872731503999873
-          },
-          "home_ol_continuity": {
-            "shap_value": -0.002812148897581892,
-            "importance": 0.002812148897581892
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.42834864859805977,
-            "importance": 0.42834864859805977
-          },
-          "home_qb_change_flag": {
-            "shap_value": 0.0004081637927447446,
-            "importance": 0.0004081637927447446
-          },
-          "away_qb_change_flag": {
-            "shap_value": -0.007778602687976672,
-            "importance": 0.007778602687976672
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.0977432090967045,
-            "importance": 0.0977432090967045
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": -0.0374744535815907,
-            "importance": 0.0374744535815907
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": -0.07676393252637695,
-            "importance": 0.07676393252637695
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.1367790549737035,
-            "importance": 0.1367790549737035
-          },
-          "home_coach_aggression": {
-            "shap_value": 0.9222814507152738,
-            "importance": 0.9222814507152738
-          },
-          "away_coach_aggression": {
-            "shap_value": 0.03015968062627678,
-            "importance": 0.03015968062627678
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": 0.00025881563266011654,
-            "importance": 0.00025881563266011654
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.05875199591860792,
-            "importance": 0.05875199591860792
-          },
-          "market_movement_units": {
-            "shap_value": -0.2361974175464684,
-            "importance": 0.2361974175464684
-          },
-          "market_closing_line": {
-            "shap_value": 0.26949826726202875,
-            "importance": 0.26949826726202875
-          },
-          "model_market_divergence": {
-            "shap_value": 0.5048070497268106,
-            "importance": 0.5048070497268106
-          },
-          "prediction_confidence": {
-            "shap_value": 0.30933118610957167,
-            "importance": 0.30933118610957167
+            "shap_value": 0.3007710074780934,
+            "importance": 0.3007710074780934
           },
           "is_high_confidence": {
             "shap_value": 0.0,
@@ -3570,979 +392,800 @@
         "top_features": [
           {
             "feature": "home_point_diff_variance",
-            "shap_value": -0.9817804377687722,
-            "importance": 0.9817804377687722,
+            "shap_value": -0.9085863233765886,
+            "importance": 0.9085863233765886,
+            "direction": "decreases"
+          },
+          {
+            "feature": "away_diff_trend",
+            "shap_value": -0.8726158055581509,
+            "importance": 0.8726158055581509,
             "direction": "decreases"
           },
           {
             "feature": "home_coach_aggression",
-            "shap_value": 0.9222814507152738,
-            "importance": 0.9222814507152738,
+            "shap_value": 0.8500116441666178,
+            "importance": 0.8500116441666178,
             "direction": "increases"
           },
           {
-            "feature": "away_diff_trend",
-            "shap_value": -0.89882406195238,
-            "importance": 0.89882406195238,
+            "feature": "home_diff_trend",
+            "shap_value": -0.511934195365365,
+            "importance": 0.511934195365365,
             "direction": "decreases"
-          },
-          {
-            "feature": "away_avg_allowed_L5",
-            "shap_value": 0.5389556468191051,
-            "importance": 0.5389556468191051,
-            "direction": "increases"
           },
           {
             "feature": "model_market_divergence",
-            "shap_value": 0.5048070497268106,
-            "importance": 0.5048070497268106,
+            "shap_value": 0.48020488430895397,
+            "importance": 0.48020488430895397,
+            "direction": "increases"
+          },
+          {
+            "feature": "away_avg_allowed_L5",
+            "shap_value": 0.46508618652494876,
+            "importance": 0.46508618652494876,
+            "direction": "increases"
+          },
+          {
+            "feature": "away_point_diff_variance",
+            "shap_value": 0.4595800271153226,
+            "importance": 0.4595800271153226,
             "direction": "increases"
           },
           {
             "feature": "home_opponent_strength",
-            "shap_value": 0.4947858409093747,
-            "importance": 0.4947858409093747,
+            "shap_value": 0.4428380504124992,
+            "importance": 0.4428380504124992,
             "direction": "increases"
           },
           {
             "feature": "away_ol_continuity",
-            "shap_value": -0.42834864859805977,
-            "importance": 0.42834864859805977,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_yards_per_play",
-            "shap_value": 0.3950903190711263,
-            "importance": 0.3950903190711263,
-            "direction": "increases"
-          },
-          {
-            "feature": "scoring_trend_advantage",
-            "shap_value": -0.3849781787671094,
-            "importance": 0.3849781787671094,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_team_tier",
-            "shap_value": -0.34574133483695163,
-            "importance": 0.34574133483695163,
-            "direction": "decreases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "New England Patriots",
-      "home_team": "Los Angeles Chargers",
-      "predicted_spread": 2.57,
-      "predicted_winner": "Los Angeles Chargers",
-      "confidence_score": 0.66,
-      "is_high_confidence": 0,
-      "vegas_spread": 3.0,
-      "model_market_divergence": 0.43,
-      "market_movement": -6.0,
-      "game_time": "09:05 PM",
-      "shap_explanation": {
-        "shap_values": [
-          -0.10181488122357546,
-          0.34844479523456073,
-          0.014716826621859412,
-          0.5870734689495458,
-          0.01556607165061905,
-          0.06235442614176463,
-          0.06893132033266312,
-          -1.2641754908499712,
-          0.04210559042722757,
-          0.0,
-          0.0024353121553684787,
-          0.15435380579596825,
-          0.21900214082096311,
-          0.08939303518263636,
-          -0.01886091450911067,
-          0.003472097165546302,
-          -0.12477780949741145,
-          -0.17270017135998528,
-          0.7272463263559764,
-          -0.18064816293998298,
-          -0.12294253256638953,
-          0.08291319740865986,
-          0.06370106507978562,
-          0.022211943100382995,
-          -0.0008074009762569289,
-          -0.004492103494131641,
-          0.04644882503045423,
-          -0.5978770809280004,
-          0.4580385812276883,
-          -0.03528147552502759,
-          -0.24980135786757102,
-          0.09925648555705713,
-          -0.2934423605655915,
-          0.14587016019735943,
-          -0.053952459079790176,
-          0.17042405208798242,
-          0.10342692440362385,
-          0.07225699455934853,
-          -0.055604854367722965,
-          0.052362296015780886,
-          -0.011885906493225774,
-          -0.2189329462581206,
-          0.21671967048834348,
-          -0.29892873607382525,
-          0.011615584713584214,
-          0.13638796650519525,
-          -0.27329546956677553,
-          0.2063403011430526,
-          0.16377456737244528,
-          -0.08393694038666581,
-          0.03873500936083147,
-          0.0001466311425974709,
-          0.04686325111257638,
-          0.054211516088558086,
-          0.13561507109484988,
-          -0.13155008981021793,
-          0.006298480752549267,
-          -0.2264471102815197,
-          -0.008682043451990466,
-          -0.004231069544402999,
-          0.04960170986053555,
-          -0.08201804815284021,
-          -0.06765788159748183,
-          -0.1298281521485151,
-          0.8655790078074088,
-          -0.08756270779355717,
-          -0.006508576019634802,
-          -0.00015995572415704372,
-          0.07926718481887775,
-          0.09739132519236612,
-          0.23518875565245195,
-          0.4029223956157266,
-          0.014787676397785247,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": -0.10181488122357546,
-            "importance": 0.10181488122357546
-          },
-          "away_avg_points_L5": {
-            "shap_value": 0.34844479523456073,
-            "importance": 0.34844479523456073
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": 0.014716826621859412,
-            "importance": 0.014716826621859412
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": 0.5870734689495458,
-            "importance": 0.5870734689495458
-          },
-          "home_win_rate_L5": {
-            "shap_value": 0.01556607165061905,
-            "importance": 0.01556607165061905
-          },
-          "away_win_rate_L5": {
-            "shap_value": 0.06235442614176463,
-            "importance": 0.06235442614176463
-          },
-          "home_diff_trend": {
-            "shap_value": 0.06893132033266312,
-            "importance": 0.06893132033266312
-          },
-          "away_diff_trend": {
-            "shap_value": -1.2641754908499712,
-            "importance": 1.2641754908499712
-          },
-          "point_spread_estimate": {
-            "shap_value": 0.04210559042722757,
-            "importance": 0.04210559042722757
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": 0.0024353121553684787,
-            "importance": 0.0024353121553684787
-          },
-          "week": {
-            "shap_value": 0.15435380579596825,
-            "importance": 0.15435380579596825
-          },
-          "is_division_game": {
-            "shap_value": 0.21900214082096311,
-            "importance": 0.21900214082096311
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.08939303518263636,
-            "importance": 0.08939303518263636
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": -0.01886091450911067,
-            "importance": 0.01886091450911067
-          },
-          "home_momentum": {
-            "shap_value": 0.003472097165546302,
-            "importance": 0.003472097165546302
-          },
-          "away_momentum": {
-            "shap_value": -0.12477780949741145,
-            "importance": 0.12477780949741145
-          },
-          "momentum_advantage": {
-            "shap_value": -0.17270017135998528,
-            "importance": 0.17270017135998528
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.7272463263559764,
-            "importance": 0.7272463263559764
-          },
-          "away_opponent_strength": {
-            "shap_value": -0.18064816293998298,
-            "importance": 0.18064816293998298
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.12294253256638953,
-            "importance": 0.12294253256638953
-          },
-          "week_normalized": {
-            "shap_value": 0.08291319740865986,
-            "importance": 0.08291319740865986
-          },
-          "is_early_season": {
-            "shap_value": 0.06370106507978562,
-            "importance": 0.06370106507978562
-          },
-          "is_mid_season": {
-            "shap_value": 0.022211943100382995,
-            "importance": 0.022211943100382995
-          },
-          "is_late_season": {
-            "shap_value": -0.0008074009762569289,
-            "importance": 0.0008074009762569289
-          },
-          "h2h_home_win_rate": {
-            "shap_value": -0.004492103494131641,
-            "importance": 0.004492103494131641
-          },
-          "h2h_games_played": {
-            "shap_value": 0.04644882503045423,
-            "importance": 0.04644882503045423
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.5978770809280004,
-            "importance": 0.5978770809280004
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.4580385812276883,
-            "importance": 0.4580385812276883
-          },
-          "consistency_advantage": {
-            "shap_value": -0.03528147552502759,
-            "importance": 0.03528147552502759
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.24980135786757102,
-            "importance": 0.24980135786757102
-          },
-          "away_scoring_trend": {
-            "shap_value": 0.09925648555705713,
-            "importance": 0.09925648555705713
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.2934423605655915,
-            "importance": 0.2934423605655915
-          },
-          "home_yards_per_play": {
-            "shap_value": 0.14587016019735943,
-            "importance": 0.14587016019735943
-          },
-          "away_yards_per_play": {
-            "shap_value": -0.053952459079790176,
-            "importance": 0.053952459079790176
-          },
-          "home_explosive_rate": {
-            "shap_value": 0.17042405208798242,
-            "importance": 0.17042405208798242
-          },
-          "away_explosive_rate": {
-            "shap_value": 0.10342692440362385,
-            "importance": 0.10342692440362385
-          },
-          "home_third_down_success": {
-            "shap_value": 0.07225699455934853,
-            "importance": 0.07225699455934853
-          },
-          "away_third_down_success": {
-            "shap_value": -0.055604854367722965,
-            "importance": 0.055604854367722965
-          },
-          "home_red_zone_td": {
-            "shap_value": 0.052362296015780886,
-            "importance": 0.052362296015780886
-          },
-          "away_red_zone_td": {
-            "shap_value": -0.011885906493225774,
-            "importance": 0.011885906493225774
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.2189329462581206,
-            "importance": 0.2189329462581206
-          },
-          "home_team_tier": {
-            "shap_value": 0.21671967048834348,
-            "importance": 0.21671967048834348
-          },
-          "away_team_tier": {
-            "shap_value": -0.29892873607382525,
-            "importance": 0.29892873607382525
-          },
-          "tier_matchup": {
-            "shap_value": 0.011615584713584214,
-            "importance": 0.011615584713584214
-          },
-          "home_form_pca1": {
-            "shap_value": 0.13638796650519525,
-            "importance": 0.13638796650519525
-          },
-          "home_form_pca2": {
-            "shap_value": -0.27329546956677553,
-            "importance": 0.27329546956677553
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.2063403011430526,
-            "importance": 0.2063403011430526
-          },
-          "away_travel_miles_21d": {
-            "shap_value": 0.16377456737244528,
-            "importance": 0.16377456737244528
-          },
-          "home_back_to_back_away": {
-            "shap_value": -0.08393694038666581,
-            "importance": 0.08393694038666581
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.03873500936083147,
-            "importance": 0.03873500936083147
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.0001466311425974709,
-            "importance": 0.0001466311425974709
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.04686325111257638,
-            "importance": 0.04686325111257638
-          },
-          "travel_advantage": {
-            "shap_value": 0.054211516088558086,
-            "importance": 0.054211516088558086
-          },
-          "home_qb_continuity": {
-            "shap_value": 0.13561507109484988,
-            "importance": 0.13561507109484988
-          },
-          "away_qb_continuity": {
-            "shap_value": -0.13155008981021793,
-            "importance": 0.13155008981021793
-          },
-          "home_ol_continuity": {
-            "shap_value": 0.006298480752549267,
-            "importance": 0.006298480752549267
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.2264471102815197,
-            "importance": 0.2264471102815197
-          },
-          "home_qb_change_flag": {
-            "shap_value": -0.008682043451990466,
-            "importance": 0.008682043451990466
-          },
-          "away_qb_change_flag": {
-            "shap_value": -0.004231069544402999,
-            "importance": 0.004231069544402999
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.04960170986053555,
-            "importance": 0.04960170986053555
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": -0.08201804815284021,
-            "importance": 0.08201804815284021
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": -0.06765788159748183,
-            "importance": 0.06765788159748183
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.1298281521485151,
-            "importance": 0.1298281521485151
-          },
-          "home_coach_aggression": {
-            "shap_value": 0.8655790078074088,
-            "importance": 0.8655790078074088
-          },
-          "away_coach_aggression": {
-            "shap_value": -0.08756270779355717,
-            "importance": 0.08756270779355717
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": -0.00015995572415704372,
-            "importance": 0.00015995572415704372
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.07926718481887775,
-            "importance": 0.07926718481887775
-          },
-          "market_movement_units": {
-            "shap_value": 0.09739132519236612,
-            "importance": 0.09739132519236612
-          },
-          "market_closing_line": {
-            "shap_value": 0.23518875565245195,
-            "importance": 0.23518875565245195
-          },
-          "model_market_divergence": {
-            "shap_value": 0.4029223956157266,
-            "importance": 0.4029223956157266
-          },
-          "prediction_confidence": {
-            "shap_value": 0.014787676397785247,
-            "importance": 0.014787676397785247
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "away_diff_trend",
-            "shap_value": -1.2641754908499712,
-            "importance": 1.2641754908499712,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 0.8655790078074088,
-            "importance": 0.8655790078074088,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.7272463263559764,
-            "importance": 0.7272463263559764,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.5978770809280004,
-            "importance": 0.5978770809280004,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_avg_allowed_L5",
-            "shap_value": 0.5870734689495458,
-            "importance": 0.5870734689495458,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_point_diff_variance",
-            "shap_value": 0.4580385812276883,
-            "importance": 0.4580385812276883,
-            "direction": "increases"
-          },
-          {
-            "feature": "model_market_divergence",
-            "shap_value": 0.4029223956157266,
-            "importance": 0.4029223956157266,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_avg_points_L5",
-            "shap_value": 0.34844479523456073,
-            "importance": 0.34844479523456073,
-            "direction": "increases"
-          },
-          {
-            "feature": "away_team_tier",
-            "shap_value": -0.29892873607382525,
-            "importance": 0.29892873607382525,
+            "shap_value": -0.43092927047440127,
+            "importance": 0.43092927047440127,
             "direction": "decreases"
           },
           {
             "feature": "scoring_trend_advantage",
-            "shap_value": -0.2934423605655915,
-            "importance": 0.2934423605655915,
+            "shap_value": -0.3596066889664665,
+            "importance": 0.3596066889664665,
             "direction": "decreases"
-          }
-        ],
-        "base_value": 0.21242339165646704
-      }
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "week": 12,
-      "away_team": "New Orleans Saints",
-      "home_team": "Cincinnati Bengals",
-      "predicted_spread": 2.33,
-      "predicted_winner": "Cincinnati Bengals",
-      "confidence_score": 0.658,
-      "is_high_confidence": 0,
-      "vegas_spread": -9.5,
-      "model_market_divergence": 11.83,
-      "market_movement": 19.0,
-      "game_time": "06:00 PM",
-      "shap_explanation": {
-        "shap_values": [
-          -0.2974888081794252,
-          0.35083383420723235,
-          0.22441652596260048,
-          0.14515631111995161,
-          0.1300185059713749,
-          0.19319980137069478,
-          0.23978570890930456,
-          -1.1174806059951763,
-          0.38306711452241793,
-          0.0,
-          -0.011917020175007452,
-          0.030592381817959903,
-          0.10117707360226234,
-          0.15333719169808543,
-          -0.03117620717411114,
-          -0.007384041691506127,
-          -0.1965190625133792,
-          -0.24845871799414482,
-          0.5838447749552971,
-          -0.250302442172726,
-          -0.2588592878110727,
-          0.005466494149970913,
-          0.0611287687238655,
-          0.0194920848159245,
-          -0.0071445721266081815,
-          0.004902694421171745,
-          -0.1326567656591034,
-          -0.5690719096575195,
-          0.18316621604350267,
-          0.04487834965713944,
-          -0.18900788573952582,
-          -0.01705429037352708,
-          -0.2962328028990074,
-          -0.09873482384290747,
-          0.2688328967648676,
-          -0.09856086775817488,
-          -0.05303140968562047,
-          -0.09465310284650627,
-          -0.06729948650899104,
-          -0.13380136735182532,
-          0.009777242937098123,
-          -0.21600376770960047,
-          0.308861748805553,
-          -0.19587855447913852,
-          -0.11689910371075662,
-          0.12836673002636034,
-          -0.3694708537461431,
-          0.18688055799926276,
-          0.07259872451181763,
-          0.060593561049718116,
-          0.09284241757722966,
-          0.00019906140282273553,
-          0.03925254454522495,
-          0.06914031562361778,
-          0.07186725874845035,
-          -0.08465473563447745,
-          -0.10443708386859271,
-          -0.30285374270952076,
-          0.0016044339354266413,
-          0.006756477567032562,
-          0.05656755227615875,
-          -0.10579952411351286,
-          -0.09869588655004577,
-          -0.13188060530620307,
-          0.8267226279207831,
-          -0.09343017519312959,
-          -0.006508576019634802,
-          -0.0003417374475657198,
-          0.056485533066138204,
-          -0.21531702426436086,
-          -0.709599207944225,
-          0.38749059847974765,
-          -0.30305138924586505,
-          0.0
-        ],
-        "feature_importance": {
-          "home_avg_points_L5": {
-            "shap_value": -0.2974888081794252,
-            "importance": 0.2974888081794252
-          },
-          "away_avg_points_L5": {
-            "shap_value": 0.35083383420723235,
-            "importance": 0.35083383420723235
-          },
-          "home_avg_allowed_L5": {
-            "shap_value": 0.22441652596260048,
-            "importance": 0.22441652596260048
-          },
-          "away_avg_allowed_L5": {
-            "shap_value": 0.14515631111995161,
-            "importance": 0.14515631111995161
-          },
-          "home_win_rate_L5": {
-            "shap_value": 0.1300185059713749,
-            "importance": 0.1300185059713749
-          },
-          "away_win_rate_L5": {
-            "shap_value": 0.19319980137069478,
-            "importance": 0.19319980137069478
-          },
-          "home_diff_trend": {
-            "shap_value": 0.23978570890930456,
-            "importance": 0.23978570890930456
-          },
-          "away_diff_trend": {
-            "shap_value": -1.1174806059951763,
-            "importance": 1.1174806059951763
-          },
-          "point_spread_estimate": {
-            "shap_value": 0.38306711452241793,
-            "importance": 0.38306711452241793
-          },
-          "home_advantage": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          },
-          "rest_advantage": {
-            "shap_value": -0.011917020175007452,
-            "importance": 0.011917020175007452
-          },
-          "week": {
-            "shap_value": 0.030592381817959903,
-            "importance": 0.030592381817959903
-          },
-          "is_division_game": {
-            "shap_value": 0.10117707360226234,
-            "importance": 0.10117707360226234
-          },
-          "home_team_home_advantage": {
-            "shap_value": 0.15333719169808543,
-            "importance": 0.15333719169808543
-          },
-          "away_team_away_disadvantage": {
-            "shap_value": -0.03117620717411114,
-            "importance": 0.03117620717411114
-          },
-          "home_momentum": {
-            "shap_value": -0.007384041691506127,
-            "importance": 0.007384041691506127
-          },
-          "away_momentum": {
-            "shap_value": -0.1965190625133792,
-            "importance": 0.1965190625133792
-          },
-          "momentum_advantage": {
-            "shap_value": -0.24845871799414482,
-            "importance": 0.24845871799414482
-          },
-          "home_opponent_strength": {
-            "shap_value": 0.5838447749552971,
-            "importance": 0.5838447749552971
-          },
-          "away_opponent_strength": {
-            "shap_value": -0.250302442172726,
-            "importance": 0.250302442172726
-          },
-          "opponent_strength_diff": {
-            "shap_value": -0.2588592878110727,
-            "importance": 0.2588592878110727
-          },
-          "week_normalized": {
-            "shap_value": 0.005466494149970913,
-            "importance": 0.005466494149970913
-          },
-          "is_early_season": {
-            "shap_value": 0.0611287687238655,
-            "importance": 0.0611287687238655
-          },
-          "is_mid_season": {
-            "shap_value": 0.0194920848159245,
-            "importance": 0.0194920848159245
-          },
-          "is_late_season": {
-            "shap_value": -0.0071445721266081815,
-            "importance": 0.0071445721266081815
-          },
-          "h2h_home_win_rate": {
-            "shap_value": 0.004902694421171745,
-            "importance": 0.004902694421171745
-          },
-          "h2h_games_played": {
-            "shap_value": -0.1326567656591034,
-            "importance": 0.1326567656591034
-          },
-          "home_point_diff_variance": {
-            "shap_value": -0.5690719096575195,
-            "importance": 0.5690719096575195
-          },
-          "away_point_diff_variance": {
-            "shap_value": 0.18316621604350267,
-            "importance": 0.18316621604350267
-          },
-          "consistency_advantage": {
-            "shap_value": 0.04487834965713944,
-            "importance": 0.04487834965713944
-          },
-          "home_scoring_trend": {
-            "shap_value": -0.18900788573952582,
-            "importance": 0.18900788573952582
-          },
-          "away_scoring_trend": {
-            "shap_value": -0.01705429037352708,
-            "importance": 0.01705429037352708
-          },
-          "scoring_trend_advantage": {
-            "shap_value": -0.2962328028990074,
-            "importance": 0.2962328028990074
-          },
-          "home_yards_per_play": {
-            "shap_value": -0.09873482384290747,
-            "importance": 0.09873482384290747
-          },
-          "away_yards_per_play": {
-            "shap_value": 0.2688328967648676,
-            "importance": 0.2688328967648676
-          },
-          "home_explosive_rate": {
-            "shap_value": -0.09856086775817488,
-            "importance": 0.09856086775817488
-          },
-          "away_explosive_rate": {
-            "shap_value": -0.05303140968562047,
-            "importance": 0.05303140968562047
-          },
-          "home_third_down_success": {
-            "shap_value": -0.09465310284650627,
-            "importance": 0.09465310284650627
-          },
-          "away_third_down_success": {
-            "shap_value": -0.06729948650899104,
-            "importance": 0.06729948650899104
-          },
-          "home_red_zone_td": {
-            "shap_value": -0.13380136735182532,
-            "importance": 0.13380136735182532
-          },
-          "away_red_zone_td": {
-            "shap_value": 0.009777242937098123,
-            "importance": 0.009777242937098123
-          },
-          "efficiency_advantage": {
-            "shap_value": -0.21600376770960047,
-            "importance": 0.21600376770960047
-          },
-          "home_team_tier": {
-            "shap_value": 0.308861748805553,
-            "importance": 0.308861748805553
-          },
-          "away_team_tier": {
-            "shap_value": -0.19587855447913852,
-            "importance": 0.19587855447913852
-          },
-          "tier_matchup": {
-            "shap_value": -0.11689910371075662,
-            "importance": 0.11689910371075662
-          },
-          "home_form_pca1": {
-            "shap_value": 0.12836673002636034,
-            "importance": 0.12836673002636034
-          },
-          "home_form_pca2": {
-            "shap_value": -0.3694708537461431,
-            "importance": 0.3694708537461431
-          },
-          "home_travel_miles_21d": {
-            "shap_value": 0.18688055799926276,
-            "importance": 0.18688055799926276
-          },
-          "away_travel_miles_21d": {
-            "shap_value": 0.07259872451181763,
-            "importance": 0.07259872451181763
-          },
-          "home_back_to_back_away": {
-            "shap_value": 0.060593561049718116,
-            "importance": 0.060593561049718116
-          },
-          "away_back_to_back_away": {
-            "shap_value": 0.09284241757722966,
-            "importance": 0.09284241757722966
-          },
-          "home_after_long_trip": {
-            "shap_value": 0.00019906140282273553,
-            "importance": 0.00019906140282273553
-          },
-          "away_timezone_disadvantage": {
-            "shap_value": 0.03925254454522495,
-            "importance": 0.03925254454522495
-          },
-          "travel_advantage": {
-            "shap_value": 0.06914031562361778,
-            "importance": 0.06914031562361778
-          },
-          "home_qb_continuity": {
-            "shap_value": 0.07186725874845035,
-            "importance": 0.07186725874845035
-          },
-          "away_qb_continuity": {
-            "shap_value": -0.08465473563447745,
-            "importance": 0.08465473563447745
-          },
-          "home_ol_continuity": {
-            "shap_value": -0.10443708386859271,
-            "importance": 0.10443708386859271
-          },
-          "away_ol_continuity": {
-            "shap_value": -0.30285374270952076,
-            "importance": 0.30285374270952076
-          },
-          "home_qb_change_flag": {
-            "shap_value": 0.0016044339354266413,
-            "importance": 0.0016044339354266413
-          },
-          "away_qb_change_flag": {
-            "shap_value": 0.006756477567032562,
-            "importance": 0.006756477567032562
-          },
-          "qb_continuity_advantage": {
-            "shap_value": 0.05656755227615875,
-            "importance": 0.05656755227615875
-          },
-          "home_4th_quarter_perf": {
-            "shap_value": -0.10579952411351286,
-            "importance": 0.10579952411351286
-          },
-          "away_4th_quarter_perf": {
-            "shap_value": -0.09869588655004577,
-            "importance": 0.09869588655004577
-          },
-          "fourth_quarter_advantage": {
-            "shap_value": -0.13188060530620307,
-            "importance": 0.13188060530620307
-          },
-          "home_coach_aggression": {
-            "shap_value": 0.8267226279207831,
-            "importance": 0.8267226279207831
-          },
-          "away_coach_aggression": {
-            "shap_value": -0.09343017519312959,
-            "importance": 0.09343017519312959
-          },
-          "home_adjustment_delta": {
-            "shap_value": -0.006508576019634802,
-            "importance": 0.006508576019634802
-          },
-          "away_adjustment_delta": {
-            "shap_value": -0.0003417374475657198,
-            "importance": 0.0003417374475657198
-          },
-          "coaching_aggression_diff": {
-            "shap_value": 0.056485533066138204,
-            "importance": 0.056485533066138204
-          },
-          "market_movement_units": {
-            "shap_value": -0.21531702426436086,
-            "importance": 0.21531702426436086
-          },
-          "market_closing_line": {
-            "shap_value": -0.709599207944225,
-            "importance": 0.709599207944225
-          },
-          "model_market_divergence": {
-            "shap_value": 0.38749059847974765,
-            "importance": 0.38749059847974765
-          },
-          "prediction_confidence": {
-            "shap_value": -0.30305138924586505,
-            "importance": 0.30305138924586505
-          },
-          "is_high_confidence": {
-            "shap_value": 0.0,
-            "importance": 0.0
-          }
-        },
-        "top_features": [
-          {
-            "feature": "away_diff_trend",
-            "shap_value": -1.1174806059951763,
-            "importance": 1.1174806059951763,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_coach_aggression",
-            "shap_value": 0.8267226279207831,
-            "importance": 0.8267226279207831,
-            "direction": "increases"
-          },
-          {
-            "feature": "market_closing_line",
-            "shap_value": -0.709599207944225,
-            "importance": 0.709599207944225,
-            "direction": "decreases"
-          },
-          {
-            "feature": "home_opponent_strength",
-            "shap_value": 0.5838447749552971,
-            "importance": 0.5838447749552971,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_point_diff_variance",
-            "shap_value": -0.5690719096575195,
-            "importance": 0.5690719096575195,
-            "direction": "decreases"
-          },
-          {
-            "feature": "model_market_divergence",
-            "shap_value": 0.38749059847974765,
-            "importance": 0.38749059847974765,
-            "direction": "increases"
-          },
-          {
-            "feature": "point_spread_estimate",
-            "shap_value": 0.38306711452241793,
-            "importance": 0.38306711452241793,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_form_pca2",
-            "shap_value": -0.3694708537461431,
-            "importance": 0.3694708537461431,
-            "direction": "decreases"
-          },
-          {
-            "feature": "away_avg_points_L5",
-            "shap_value": 0.35083383420723235,
-            "importance": 0.35083383420723235,
-            "direction": "increases"
-          },
-          {
-            "feature": "home_team_tier",
-            "shap_value": 0.308861748805553,
-            "importance": 0.308861748805553,
-            "direction": "increases"
           }
         ],
         "base_value": 0.21242339165646704
       }
     }
   ],
-  "nba": [],
-  "generated_at": "2026-11-29T07:43:16.773089",
-  "nfl_count": 10,
-  "nba_count": 0
+  "nba": [
+    {
+      "date": "2026-11-30",
+      "game_time_est": "07:00 PM EST",
+      "away_team": "Washington Wizards",
+      "home_team": "Charlotte Hornets",
+      "predicted_spread": 4.1,
+      "predicted_winner": "Charlotte Hornets",
+      "confidence_score": 0.788,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": 3.5,
+      "divergence": 0.6046432629664453,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 2.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.22,
+      "late_game_advantage": 0.11,
+      "home_clutch_factor": -5.0,
+      "away_clutch_factor": 0.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-11-30",
+      "game_time_est": "07:00 PM EST",
+      "away_team": "Denver Nuggets",
+      "home_team": "Detroit Pistons",
+      "predicted_spread": 4.3,
+      "predicted_winner": "Detroit Pistons",
+      "confidence_score": 0.789,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": 2.5,
+      "divergence": 1.8236771961361038,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 1.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.36,
+      "late_game_advantage": 0.18,
+      "home_clutch_factor": 1.0,
+      "away_clutch_factor": 2.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-11-30",
+      "game_time_est": "07:30 PM EST",
+      "away_team": "Oklahoma City Thunder",
+      "home_team": "Brooklyn Nets",
+      "predicted_spread": 3.0,
+      "predicted_winner": "Brooklyn Nets",
+      "confidence_score": 0.786,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": -8.5,
+      "divergence": 11.46630164545591,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.75,
+      "late_game_advantage": -0.38,
+      "home_clutch_factor": -3.0,
+      "away_clutch_factor": -2.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-11-30",
+      "game_time_est": "07:30 PM EST",
+      "away_team": "Los Angeles Lakers",
+      "home_team": "Houston Rockets",
+      "predicted_spread": 5.2,
+      "predicted_winner": "Houston Rockets",
+      "confidence_score": 0.789,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 4.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 1.22,
+      "late_game_advantage": 0.61,
+      "home_clutch_factor": -1.0,
+      "away_clutch_factor": 0.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-11-30",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "Boston Celtics",
+      "home_team": "Dallas Mavericks",
+      "predicted_spread": 4.0,
+      "predicted_winner": "Dallas Mavericks",
+      "confidence_score": 0.794,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": -2.5,
+      "divergence": 6.526935977386619,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -1.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.42,
+      "late_game_advantage": -0.21,
+      "home_clutch_factor": 3.0,
+      "away_clutch_factor": -1.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-11-30",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "San Antonio Spurs",
+      "home_team": "Milwaukee Bucks",
+      "predicted_spread": 2.9,
+      "predicted_winner": "Milwaukee Bucks",
+      "confidence_score": 0.787,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": -13.5,
+      "divergence": 16.38902948615931,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.9,
+      "late_game_advantage": -0.45,
+      "home_clutch_factor": 1.0,
+      "away_clutch_factor": -1.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-11-30",
+      "game_time_est": "10:00 PM EST",
+      "away_team": "New Orleans Pelicans",
+      "home_team": "Sacramento Kings",
+      "predicted_spread": 3.2,
+      "predicted_winner": "Sacramento Kings",
+      "confidence_score": 0.786,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": -2.5,
+      "divergence": 5.697879997430398,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.52,
+      "late_game_advantage": -0.26,
+      "home_clutch_factor": -1.0,
+      "away_clutch_factor": 0.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-01",
+      "game_time_est": "07:00 PM EST",
+      "away_team": "Indiana Pacers",
+      "home_team": "Cleveland Cavaliers",
+      "predicted_spread": 4.7,
+      "predicted_winner": "Cleveland Cavaliers",
+      "confidence_score": 0.796,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -1.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.08,
+      "late_game_advantage": 0.04,
+      "home_clutch_factor": -1.0,
+      "away_clutch_factor": -3.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-01",
+      "game_time_est": "07:00 PM EST",
+      "away_team": "Memphis Grizzlies",
+      "home_team": "Philadelphia 76ers",
+      "predicted_spread": 3.2,
+      "predicted_winner": "Philadelphia 76ers",
+      "confidence_score": 0.785,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 2.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.45,
+      "late_game_advantage": -0.23,
+      "home_clutch_factor": 5.0,
+      "away_clutch_factor": 4.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-01",
+      "game_time_est": "07:30 PM EST",
+      "away_team": "Atlanta Hawks",
+      "home_team": "Miami Heat",
+      "predicted_spread": 3.0,
+      "predicted_winner": "Miami Heat",
+      "confidence_score": 0.789,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 3.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -1.01,
+      "late_game_advantage": -0.51,
+      "home_clutch_factor": 0.0,
+      "away_clutch_factor": 6.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-01",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "New York Knicks",
+      "home_team": "Chicago Bulls",
+      "predicted_spread": 4.1,
+      "predicted_winner": "Chicago Bulls",
+      "confidence_score": 0.786,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.39,
+      "late_game_advantage": 0.19,
+      "home_clutch_factor": -2.0,
+      "away_clutch_factor": 0.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-01",
+      "game_time_est": "08:30 PM EST",
+      "away_team": "Toronto Raptors",
+      "home_team": "Houston Rockets",
+      "predicted_spread": 4.0,
+      "predicted_winner": "Houston Rockets",
+      "confidence_score": 0.787,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.18,
+      "late_game_advantage": 0.09,
+      "home_clutch_factor": -1.0,
+      "away_clutch_factor": -4.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-01",
+      "game_time_est": "09:00 PM EST",
+      "away_team": "Los Angeles Clippers",
+      "home_team": "Phoenix Suns",
+      "predicted_spread": 5.5,
+      "predicted_winner": "Phoenix Suns",
+      "confidence_score": 0.798,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -2.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.66,
+      "late_game_advantage": 0.33,
+      "home_clutch_factor": -3.0,
+      "away_clutch_factor": 0.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-01",
+      "game_time_est": "10:00 PM EST",
+      "away_team": "Utah Jazz",
+      "home_team": "Golden State Warriors",
+      "predicted_spread": 4.0,
+      "predicted_winner": "Golden State Warriors",
+      "confidence_score": 0.789,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 4.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.11,
+      "late_game_advantage": 0.05,
+      "home_clutch_factor": 4.0,
+      "away_clutch_factor": 0.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-01",
+      "game_time_est": "11:00 PM EST",
+      "away_team": "Minnesota Timberwolves",
+      "home_team": "Portland Trail Blazers",
+      "predicted_spread": 4.0,
+      "predicted_winner": "Portland Trail Blazers",
+      "confidence_score": 0.799,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -2.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.91,
+      "late_game_advantage": -0.45,
+      "home_clutch_factor": 0.0,
+      "away_clutch_factor": -3.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "07:00 PM EST",
+      "away_team": "Memphis Grizzlies",
+      "home_team": "Detroit Pistons",
+      "predicted_spread": 3.6,
+      "predicted_winner": "Detroit Pistons",
+      "confidence_score": 0.787,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.21,
+      "late_game_advantage": -0.1,
+      "home_clutch_factor": 1.0,
+      "away_clutch_factor": 4.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "07:00 PM EST",
+      "away_team": "Denver Nuggets",
+      "home_team": "Philadelphia 76ers",
+      "predicted_spread": 3.8,
+      "predicted_winner": "Philadelphia 76ers",
+      "confidence_score": 0.786,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 3.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.11,
+      "late_game_advantage": 0.06,
+      "home_clutch_factor": 5.0,
+      "away_clutch_factor": 2.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "07:30 PM EST",
+      "away_team": "Charlotte Hornets",
+      "home_team": "Boston Celtics",
+      "predicted_spread": 4.6,
+      "predicted_winner": "Boston Celtics",
+      "confidence_score": 0.789,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 3.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.62,
+      "late_game_advantage": 0.31,
+      "home_clutch_factor": -1.0,
+      "away_clutch_factor": -5.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "Orlando Magic",
+      "home_team": "Dallas Mavericks",
+      "predicted_spread": 3.9,
+      "predicted_winner": "Dallas Mavericks",
+      "confidence_score": 0.789,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.01,
+      "late_game_advantage": -0.0,
+      "home_clutch_factor": 3.0,
+      "away_clutch_factor": 1.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "New York Knicks",
+      "home_team": "Milwaukee Bucks",
+      "predicted_spread": 4.0,
+      "predicted_winner": "Milwaukee Bucks",
+      "confidence_score": 0.787,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.24,
+      "late_game_advantage": 0.12,
+      "home_clutch_factor": 1.0,
+      "away_clutch_factor": 0.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "Los Angeles Lakers",
+      "home_team": "New Orleans Pelicans",
+      "predicted_spread": 3.9,
+      "predicted_winner": "New Orleans Pelicans",
+      "confidence_score": 0.789,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 4.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.0,
+      "late_game_advantage": 0.0,
+      "home_clutch_factor": 0.0,
+      "away_clutch_factor": 0.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "Brooklyn Nets",
+      "home_team": "Oklahoma City Thunder",
+      "predicted_spread": 4.5,
+      "predicted_winner": "Oklahoma City Thunder",
+      "confidence_score": 0.786,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": 8.5,
+      "divergence": 4.0271200025696015,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 0.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.75,
+      "late_game_advantage": 0.38,
+      "home_clutch_factor": -2.0,
+      "away_clutch_factor": -3.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "Indiana Pacers",
+      "home_team": "Atlanta Hawks",
+      "predicted_spread": 6.7,
+      "predicted_winner": "Atlanta Hawks",
+      "confidence_score": 0.813,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -4.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.48,
+      "late_game_advantage": 0.24,
+      "home_clutch_factor": 6.0,
+      "away_clutch_factor": -3.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "08:00 PM EST",
+      "away_team": "Toronto Raptors",
+      "home_team": "San Antonio Spurs",
+      "predicted_spread": 5.0,
+      "predicted_winner": "San Antonio Spurs",
+      "confidence_score": 0.799,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -2.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.09,
+      "late_game_advantage": 0.05,
+      "home_clutch_factor": -1.0,
+      "away_clutch_factor": -4.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "09:00 PM EST",
+      "away_team": "Sacramento Kings",
+      "home_team": "Phoenix Suns",
+      "predicted_spread": 6.0,
+      "predicted_winner": "Phoenix Suns",
+      "confidence_score": 0.798,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -2.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 1.18,
+      "late_game_advantage": 0.59,
+      "home_clutch_factor": -3.0,
+      "away_clutch_factor": -1.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-02",
+      "game_time_est": "10:30 PM EST",
+      "away_team": "Minnesota Timberwolves",
+      "home_team": "Los Angeles Clippers",
+      "predicted_spread": 3.0,
+      "predicted_winner": "Los Angeles Clippers",
+      "confidence_score": 0.788,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": NaN,
+      "divergence": NaN,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": 2.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -0.91,
+      "late_game_advantage": -0.45,
+      "home_clutch_factor": 0.0,
+      "away_clutch_factor": -3.0,
+      "_clutch_backend_only": true
+    }
+  ],
+  "generated_at": "2026-11-30T07:35:44.659915",
+  "nfl_count": 1,
+  "nba_count": 26
 }
