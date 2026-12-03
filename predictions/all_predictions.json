@@ -1,314 +1,461 @@
 {
-  "nfl": [],
+  "nfl": [
+    {
+      "sport": "NFL",
+      "date": "2026-12-04",
+      "week": 13,
+      "away_team": "Kansas City Chiefs",
+      "home_team": "Los Angeles Rams",
+      "predicted_spread": 0.71,
+      "predicted_winner": "Los Angeles Rams",
+      "confidence_score": 0.658,
+      "is_high_confidence": 0,
+      "vegas_spread": -1.5,
+      "model_market_divergence": 2.21,
+      "market_movement": 3.0,
+      "game_time": "01:15 AM",
+      "shap_explanation": {
+        "shap_values": [
+          0.06749092193047318,
+          -0.29203068930939535,
+          -0.3077868662364547,
+          -0.984538857394017,
+          -0.055247503925488675,
+          -0.3971991182920405,
+          -0.05464634269997049,
+          0.8471139583448081,
+          0.3096227642987571,
+          0.0,
+          0.0077186276192583135,
+          0.11728663220343435,
+          0.33814572004504584,
+          0.08192424028443948,
+          0.04231883971861066,
+          0.07673631001466333,
+          -0.00717622247785556,
+          -0.26069511463362444,
+          0.5761000215939862,
+          -0.05791260196526572,
+          -0.022187987788409486,
+          0.06585174404545796,
+          0.005887403910273861,
+          -0.005677631010780715,
+          0.026050488515035112,
+          -0.01991079820694509,
+          0.04638271494989169,
+          -1.0207029042197022,
+          0.37073620939202845,
+          0.03081742924159016,
+          -0.29346996004027914,
+          0.05981199435542884,
+          -0.1734577541751261,
+          0.1869820453375854,
+          -0.3133819331174408,
+          0.10811733520215512,
+          -0.10051520895913882,
+          -0.1091764879124791,
+          -0.06235630740453644,
+          0.005048531664506299,
+          -0.11500396132363676,
+          -0.21109938891110347,
+          0.054110018898912246,
+          -0.5479379104039925,
+          -0.03754441689713542,
+          0.418547552457636,
+          -0.47677719081446,
+          0.22663514235454613,
+          0.23787660925294632,
+          -0.0490562796798622,
+          0.08501224997625428,
+          0.00019906140282273553,
+          0.08541689499281112,
+          0.038278882790102206,
+          -0.09843322675332492,
+          -0.11714237383771106,
+          -0.11215756411557663,
+          -0.4081036371917203,
+          0.00043679132853867485,
+          -0.008699015230013174,
+          0.1627828005622014,
+          -0.09690902659168757,
+          0.007268837244802739,
+          -0.12070042123953584,
+          0.5173911612384675,
+          -0.1535537346673091,
+          -0.006508576019634802,
+          -0.00015995572415704372,
+          -0.016458478762283166,
+          -0.12122925819517114,
+          -0.19675663708958752,
+          0.23840147970085496,
+          -0.15993784445979797,
+          0.0
+        ],
+        "feature_importance": {
+          "home_avg_points_L5": {
+            "shap_value": 0.06749092193047318,
+            "importance": 0.06749092193047318
+          },
+          "away_avg_points_L5": {
+            "shap_value": -0.29203068930939535,
+            "importance": 0.29203068930939535
+          },
+          "home_avg_allowed_L5": {
+            "shap_value": -0.3077868662364547,
+            "importance": 0.3077868662364547
+          },
+          "away_avg_allowed_L5": {
+            "shap_value": -0.984538857394017,
+            "importance": 0.984538857394017
+          },
+          "home_win_rate_L5": {
+            "shap_value": -0.055247503925488675,
+            "importance": 0.055247503925488675
+          },
+          "away_win_rate_L5": {
+            "shap_value": -0.3971991182920405,
+            "importance": 0.3971991182920405
+          },
+          "home_diff_trend": {
+            "shap_value": -0.05464634269997049,
+            "importance": 0.05464634269997049
+          },
+          "away_diff_trend": {
+            "shap_value": 0.8471139583448081,
+            "importance": 0.8471139583448081
+          },
+          "point_spread_estimate": {
+            "shap_value": 0.3096227642987571,
+            "importance": 0.3096227642987571
+          },
+          "home_advantage": {
+            "shap_value": 0.0,
+            "importance": 0.0
+          },
+          "rest_advantage": {
+            "shap_value": 0.0077186276192583135,
+            "importance": 0.0077186276192583135
+          },
+          "week": {
+            "shap_value": 0.11728663220343435,
+            "importance": 0.11728663220343435
+          },
+          "is_division_game": {
+            "shap_value": 0.33814572004504584,
+            "importance": 0.33814572004504584
+          },
+          "home_team_home_advantage": {
+            "shap_value": 0.08192424028443948,
+            "importance": 0.08192424028443948
+          },
+          "away_team_away_disadvantage": {
+            "shap_value": 0.04231883971861066,
+            "importance": 0.04231883971861066
+          },
+          "home_momentum": {
+            "shap_value": 0.07673631001466333,
+            "importance": 0.07673631001466333
+          },
+          "away_momentum": {
+            "shap_value": -0.00717622247785556,
+            "importance": 0.00717622247785556
+          },
+          "momentum_advantage": {
+            "shap_value": -0.26069511463362444,
+            "importance": 0.26069511463362444
+          },
+          "home_opponent_strength": {
+            "shap_value": 0.5761000215939862,
+            "importance": 0.5761000215939862
+          },
+          "away_opponent_strength": {
+            "shap_value": -0.05791260196526572,
+            "importance": 0.05791260196526572
+          },
+          "opponent_strength_diff": {
+            "shap_value": -0.022187987788409486,
+            "importance": 0.022187987788409486
+          },
+          "week_normalized": {
+            "shap_value": 0.06585174404545796,
+            "importance": 0.06585174404545796
+          },
+          "is_early_season": {
+            "shap_value": 0.005887403910273861,
+            "importance": 0.005887403910273861
+          },
+          "is_mid_season": {
+            "shap_value": -0.005677631010780715,
+            "importance": 0.005677631010780715
+          },
+          "is_late_season": {
+            "shap_value": 0.026050488515035112,
+            "importance": 0.026050488515035112
+          },
+          "h2h_home_win_rate": {
+            "shap_value": -0.01991079820694509,
+            "importance": 0.01991079820694509
+          },
+          "h2h_games_played": {
+            "shap_value": 0.04638271494989169,
+            "importance": 0.04638271494989169
+          },
+          "home_point_diff_variance": {
+            "shap_value": -1.0207029042197022,
+            "importance": 1.0207029042197022
+          },
+          "away_point_diff_variance": {
+            "shap_value": 0.37073620939202845,
+            "importance": 0.37073620939202845
+          },
+          "consistency_advantage": {
+            "shap_value": 0.03081742924159016,
+            "importance": 0.03081742924159016
+          },
+          "home_scoring_trend": {
+            "shap_value": -0.29346996004027914,
+            "importance": 0.29346996004027914
+          },
+          "away_scoring_trend": {
+            "shap_value": 0.05981199435542884,
+            "importance": 0.05981199435542884
+          },
+          "scoring_trend_advantage": {
+            "shap_value": -0.1734577541751261,
+            "importance": 0.1734577541751261
+          },
+          "home_yards_per_play": {
+            "shap_value": 0.1869820453375854,
+            "importance": 0.1869820453375854
+          },
+          "away_yards_per_play": {
+            "shap_value": -0.3133819331174408,
+            "importance": 0.3133819331174408
+          },
+          "home_explosive_rate": {
+            "shap_value": 0.10811733520215512,
+            "importance": 0.10811733520215512
+          },
+          "away_explosive_rate": {
+            "shap_value": -0.10051520895913882,
+            "importance": 0.10051520895913882
+          },
+          "home_third_down_success": {
+            "shap_value": -0.1091764879124791,
+            "importance": 0.1091764879124791
+          },
+          "away_third_down_success": {
+            "shap_value": -0.06235630740453644,
+            "importance": 0.06235630740453644
+          },
+          "home_red_zone_td": {
+            "shap_value": 0.005048531664506299,
+            "importance": 0.005048531664506299
+          },
+          "away_red_zone_td": {
+            "shap_value": -0.11500396132363676,
+            "importance": 0.11500396132363676
+          },
+          "efficiency_advantage": {
+            "shap_value": -0.21109938891110347,
+            "importance": 0.21109938891110347
+          },
+          "home_team_tier": {
+            "shap_value": 0.054110018898912246,
+            "importance": 0.054110018898912246
+          },
+          "away_team_tier": {
+            "shap_value": -0.5479379104039925,
+            "importance": 0.5479379104039925
+          },
+          "tier_matchup": {
+            "shap_value": -0.03754441689713542,
+            "importance": 0.03754441689713542
+          },
+          "home_form_pca1": {
+            "shap_value": 0.418547552457636,
+            "importance": 0.418547552457636
+          },
+          "home_form_pca2": {
+            "shap_value": -0.47677719081446,
+            "importance": 0.47677719081446
+          },
+          "home_travel_miles_21d": {
+            "shap_value": 0.22663514235454613,
+            "importance": 0.22663514235454613
+          },
+          "away_travel_miles_21d": {
+            "shap_value": 0.23787660925294632,
+            "importance": 0.23787660925294632
+          },
+          "home_back_to_back_away": {
+            "shap_value": -0.0490562796798622,
+            "importance": 0.0490562796798622
+          },
+          "away_back_to_back_away": {
+            "shap_value": 0.08501224997625428,
+            "importance": 0.08501224997625428
+          },
+          "home_after_long_trip": {
+            "shap_value": 0.00019906140282273553,
+            "importance": 0.00019906140282273553
+          },
+          "away_timezone_disadvantage": {
+            "shap_value": 0.08541689499281112,
+            "importance": 0.08541689499281112
+          },
+          "travel_advantage": {
+            "shap_value": 0.038278882790102206,
+            "importance": 0.038278882790102206
+          },
+          "home_qb_continuity": {
+            "shap_value": -0.09843322675332492,
+            "importance": 0.09843322675332492
+          },
+          "away_qb_continuity": {
+            "shap_value": -0.11714237383771106,
+            "importance": 0.11714237383771106
+          },
+          "home_ol_continuity": {
+            "shap_value": -0.11215756411557663,
+            "importance": 0.11215756411557663
+          },
+          "away_ol_continuity": {
+            "shap_value": -0.4081036371917203,
+            "importance": 0.4081036371917203
+          },
+          "home_qb_change_flag": {
+            "shap_value": 0.00043679132853867485,
+            "importance": 0.00043679132853867485
+          },
+          "away_qb_change_flag": {
+            "shap_value": -0.008699015230013174,
+            "importance": 0.008699015230013174
+          },
+          "qb_continuity_advantage": {
+            "shap_value": 0.1627828005622014,
+            "importance": 0.1627828005622014
+          },
+          "home_4th_quarter_perf": {
+            "shap_value": -0.09690902659168757,
+            "importance": 0.09690902659168757
+          },
+          "away_4th_quarter_perf": {
+            "shap_value": 0.007268837244802739,
+            "importance": 0.007268837244802739
+          },
+          "fourth_quarter_advantage": {
+            "shap_value": -0.12070042123953584,
+            "importance": 0.12070042123953584
+          },
+          "home_coach_aggression": {
+            "shap_value": 0.5173911612384675,
+            "importance": 0.5173911612384675
+          },
+          "away_coach_aggression": {
+            "shap_value": -0.1535537346673091,
+            "importance": 0.1535537346673091
+          },
+          "home_adjustment_delta": {
+            "shap_value": -0.006508576019634802,
+            "importance": 0.006508576019634802
+          },
+          "away_adjustment_delta": {
+            "shap_value": -0.00015995572415704372,
+            "importance": 0.00015995572415704372
+          },
+          "coaching_aggression_diff": {
+            "shap_value": -0.016458478762283166,
+            "importance": 0.016458478762283166
+          },
+          "market_movement_units": {
+            "shap_value": -0.12122925819517114,
+            "importance": 0.12122925819517114
+          },
+          "market_closing_line": {
+            "shap_value": -0.19675663708958752,
+            "importance": 0.19675663708958752
+          },
+          "model_market_divergence": {
+            "shap_value": 0.23840147970085496,
+            "importance": 0.23840147970085496
+          },
+          "prediction_confidence": {
+            "shap_value": -0.15993784445979797,
+            "importance": 0.15993784445979797
+          },
+          "is_high_confidence": {
+            "shap_value": 0.0,
+            "importance": 0.0
+          }
+        },
+        "top_features": [
+          {
+            "feature": "home_point_diff_variance",
+            "shap_value": -1.0207029042197022,
+            "importance": 1.0207029042197022,
+            "direction": "decreases"
+          },
+          {
+            "feature": "away_avg_allowed_L5",
+            "shap_value": -0.984538857394017,
+            "importance": 0.984538857394017,
+            "direction": "decreases"
+          },
+          {
+            "feature": "away_diff_trend",
+            "shap_value": 0.8471139583448081,
+            "importance": 0.8471139583448081,
+            "direction": "increases"
+          },
+          {
+            "feature": "home_opponent_strength",
+            "shap_value": 0.5761000215939862,
+            "importance": 0.5761000215939862,
+            "direction": "increases"
+          },
+          {
+            "feature": "away_team_tier",
+            "shap_value": -0.5479379104039925,
+            "importance": 0.5479379104039925,
+            "direction": "decreases"
+          },
+          {
+            "feature": "home_coach_aggression",
+            "shap_value": 0.5173911612384675,
+            "importance": 0.5173911612384675,
+            "direction": "increases"
+          },
+          {
+            "feature": "home_form_pca2",
+            "shap_value": -0.47677719081446,
+            "importance": 0.47677719081446,
+            "direction": "decreases"
+          },
+          {
+            "feature": "home_form_pca1",
+            "shap_value": 0.418547552457636,
+            "importance": 0.418547552457636,
+            "direction": "increases"
+          },
+          {
+            "feature": "away_ol_continuity",
+            "shap_value": -0.4081036371917203,
+            "importance": 0.4081036371917203,
+            "direction": "decreases"
+          },
+          {
+            "feature": "away_win_rate_L5",
+            "shap_value": -0.3971991182920405,
+            "importance": 0.3971991182920405,
+            "direction": "decreases"
+          }
+        ],
+        "base_value": 0.21242339165646704
+      }
+    }
+  ],
   "nba": [
-    {
-      "date": "2026-12-02",
-      "game_time_est": "07:00 PM EST",
-      "away_team": "Memphis Grizzlies",
-      "home_team": "Detroit Pistons",
-      "predicted_spread": 3.6,
-      "predicted_winner": "Detroit Pistons",
-      "confidence_score": 0.787,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": 7.5,
-      "divergence": 3.88042912726992,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": 0.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": -0.19,
-      "late_game_advantage": -0.1,
-      "home_clutch_factor": 1.0,
-      "away_clutch_factor": 4.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "07:00 PM EST",
-      "away_team": "Denver Nuggets",
-      "home_team": "Philadelphia 76ers",
-      "predicted_spread": 3.9,
-      "predicted_winner": "Philadelphia 76ers",
-      "confidence_score": 0.786,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": -6.5,
-      "divergence": 10.435361780256404,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": 3.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.22,
-      "late_game_advantage": 0.11,
-      "home_clutch_factor": 5.0,
-      "away_clutch_factor": 2.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "07:30 PM EST",
-      "away_team": "Charlotte Hornets",
-      "home_team": "Boston Celtics",
-      "predicted_spread": 4.6,
-      "predicted_winner": "Boston Celtics",
-      "confidence_score": 0.789,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": 12.5,
-      "divergence": 7.92012053120488,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": 3.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.59,
-      "late_game_advantage": 0.3,
-      "home_clutch_factor": -1.0,
-      "away_clutch_factor": -4.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "08:00 PM EST",
-      "away_team": "Orlando Magic",
-      "home_team": "Dallas Mavericks",
-      "predicted_spread": 3.8,
-      "predicted_winner": "Dallas Mavericks",
-      "confidence_score": 0.789,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": 1.5,
-      "divergence": 2.317992173423815,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": 0.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": -0.14,
-      "late_game_advantage": -0.07,
-      "home_clutch_factor": 3.0,
-      "away_clutch_factor": 1.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "08:00 PM EST",
-      "away_team": "New York Knicks",
-      "home_team": "Milwaukee Bucks",
-      "predicted_spread": 4.1,
-      "predicted_winner": "Milwaukee Bucks",
-      "confidence_score": 0.787,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": -7.5,
-      "divergence": 11.643029486159309,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": 0.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.35,
-      "late_game_advantage": 0.18,
-      "home_clutch_factor": 1.0,
-      "away_clutch_factor": 0.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "08:00 PM EST",
-      "away_team": "Los Angeles Lakers",
-      "home_team": "New Orleans Pelicans",
-      "predicted_spread": 3.9,
-      "predicted_winner": "New Orleans Pelicans",
-      "confidence_score": 0.789,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": NaN,
-      "divergence": NaN,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": 4.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.0,
-      "late_game_advantage": 0.0,
-      "home_clutch_factor": 0.0,
-      "away_clutch_factor": 0.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "08:00 PM EST",
-      "away_team": "Brooklyn Nets",
-      "home_team": "Oklahoma City Thunder",
-      "predicted_spread": 4.4,
-      "predicted_winner": "Oklahoma City Thunder",
-      "confidence_score": 0.786,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": 11.5,
-      "divergence": 7.0511200025696015,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": 0.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.73,
-      "late_game_advantage": 0.36,
-      "home_clutch_factor": -2.0,
-      "away_clutch_factor": -2.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "08:00 PM EST",
-      "away_team": "Indiana Pacers",
-      "home_team": "Atlanta Hawks",
-      "predicted_spread": 6.7,
-      "predicted_winner": "Atlanta Hawks",
-      "confidence_score": 0.813,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": 6.5,
-      "divergence": 0.17652094979210986,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": -4.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.48,
-      "late_game_advantage": 0.24,
-      "home_clutch_factor": 4.0,
-      "away_clutch_factor": -2.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "08:00 PM EST",
-      "away_team": "Toronto Raptors",
-      "home_team": "San Antonio Spurs",
-      "predicted_spread": 4.9,
-      "predicted_winner": "San Antonio Spurs",
-      "confidence_score": 0.799,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": 13.5,
-      "divergence": 8.55606140529723,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": -2.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.06,
-      "late_game_advantage": 0.03,
-      "home_clutch_factor": -1.0,
-      "away_clutch_factor": -5.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "09:00 PM EST",
-      "away_team": "Sacramento Kings",
-      "home_team": "Phoenix Suns",
-      "predicted_spread": 5.5,
-      "predicted_winner": "Phoenix Suns",
-      "confidence_score": 0.798,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": 9.5,
-      "divergence": 3.976943635257676,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": -2.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.73,
-      "late_game_advantage": 0.37,
-      "home_clutch_factor": -2.0,
-      "away_clutch_factor": 0.0,
-      "_clutch_backend_only": true
-    },
-    {
-      "date": "2026-12-02",
-      "game_time_est": "10:30 PM EST",
-      "away_team": "Minnesota Timberwolves",
-      "home_team": "Los Angeles Clippers",
-      "predicted_spread": 2.8,
-      "predicted_winner": "Los Angeles Clippers",
-      "confidence_score": 0.788,
-      "is_high_confidence": 1,
-      "sport": "NBA",
-      "vegas_spread": NaN,
-      "divergence": NaN,
-      "clutch_analyzer_used": true,
-      "rest_advantage": 0.0,
-      "home_rest_days": 2.0,
-      "away_rest_days": 2.0,
-      "home_is_b2b": 0,
-      "away_is_b2b": 0,
-      "net_rating_advantage": 0.0,
-      "streak_advantage": 2.0,
-      "home_avg_points_L10": 0.0,
-      "away_avg_points_L10": 0.0,
-      "clutch_adjustment": -1.06,
-      "late_game_advantage": -0.53,
-      "home_clutch_factor": 0.0,
-      "away_clutch_factor": -3.0,
-      "_clutch_backend_only": true
-    },
     {
       "date": "2026-12-03",
       "game_time_est": "07:30 PM EST",
@@ -319,8 +466,8 @@
       "confidence_score": 0.789,
       "is_high_confidence": 1,
       "sport": "NBA",
-      "vegas_spread": NaN,
-      "divergence": NaN,
+      "vegas_spread": 10.5,
+      "divergence": 6.146948278125629,
       "clutch_analyzer_used": true,
       "rest_advantage": 0.0,
       "home_rest_days": 2.0,
@@ -347,8 +494,8 @@
       "confidence_score": 0.798,
       "is_high_confidence": 1,
       "sport": "NBA",
-      "vegas_spread": NaN,
-      "divergence": NaN,
+      "vegas_spread": -3.5,
+      "divergence": 8.216247719403087,
       "clutch_analyzer_used": true,
       "rest_advantage": 0.0,
       "home_rest_days": 2.0,
@@ -375,8 +522,8 @@
       "confidence_score": 0.794,
       "is_high_confidence": 1,
       "sport": "NBA",
-      "vegas_spread": NaN,
-      "divergence": NaN,
+      "vegas_spread": 10.5,
+      "divergence": 6.553731831215941,
       "clutch_analyzer_used": true,
       "rest_advantage": 0.0,
       "home_rest_days": 2.0,
@@ -403,8 +550,8 @@
       "confidence_score": 0.805,
       "is_high_confidence": 1,
       "sport": "NBA",
-      "vegas_spread": -1.5,
-      "divergence": 7.297583806169014,
+      "vegas_spread": -2.5,
+      "divergence": 8.299583806169014,
       "clutch_analyzer_used": true,
       "rest_advantage": 0.0,
       "home_rest_days": 2.0,
@@ -415,10 +562,10 @@
       "streak_advantage": -3.0,
       "home_avg_points_L10": 0.0,
       "away_avg_points_L10": 0.0,
-      "clutch_adjustment": 0.35,
+      "clutch_adjustment": 0.36,
       "late_game_advantage": 0.18,
       "home_clutch_factor": 4.0,
-      "away_clutch_factor": 5.0,
+      "away_clutch_factor": 4.0,
       "_clutch_backend_only": true
     },
     {
@@ -426,13 +573,13 @@
       "game_time_est": "09:30 PM EST",
       "away_team": "San Antonio Spurs",
       "home_team": "Dallas Mavericks",
-      "predicted_spread": 3.1,
+      "predicted_spread": 3.2,
       "predicted_winner": "Dallas Mavericks",
       "confidence_score": 0.789,
       "is_high_confidence": 1,
       "sport": "NBA",
-      "vegas_spread": -8.5,
-      "divergence": 11.590989549922671,
+      "vegas_spread": -9.5,
+      "divergence": 12.667989549922671,
       "clutch_analyzer_used": true,
       "rest_advantage": 0.0,
       "home_rest_days": 2.0,
@@ -443,14 +590,70 @@
       "streak_advantage": 2.0,
       "home_avg_points_L10": 0.0,
       "away_avg_points_L10": 0.0,
-      "clutch_adjustment": -0.83,
-      "late_game_advantage": -0.42,
+      "clutch_adjustment": -0.76,
+      "late_game_advantage": -0.38,
       "home_clutch_factor": 3.0,
       "away_clutch_factor": -1.0,
       "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-05",
+      "game_time_est": "07:30 PM EST",
+      "away_team": "Boston Celtics",
+      "home_team": "Detroit Pistons",
+      "predicted_spread": 5.4,
+      "predicted_winner": "Detroit Pistons",
+      "confidence_score": 0.803,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": -2.5,
+      "divergence": 7.903447944581082,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -3.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": 0.13,
+      "late_game_advantage": 0.07,
+      "home_clutch_factor": 1.0,
+      "away_clutch_factor": -1.0,
+      "_clutch_backend_only": true
+    },
+    {
+      "date": "2026-12-05",
+      "game_time_est": "10:00 PM EST",
+      "away_team": "Memphis Grizzlies",
+      "home_team": "Portland Trail Blazers",
+      "predicted_spread": 3.7,
+      "predicted_winner": "Portland Trail Blazers",
+      "confidence_score": 0.799,
+      "is_high_confidence": 1,
+      "sport": "NBA",
+      "vegas_spread": 4.5,
+      "divergence": 0.7956744079835074,
+      "clutch_analyzer_used": true,
+      "rest_advantage": 0.0,
+      "home_rest_days": 2.0,
+      "away_rest_days": 2.0,
+      "home_is_b2b": 0,
+      "away_is_b2b": 0,
+      "net_rating_advantage": 0.0,
+      "streak_advantage": -2.0,
+      "home_avg_points_L10": 0.0,
+      "away_avg_points_L10": 0.0,
+      "clutch_adjustment": -1.18,
+      "late_game_advantage": -0.59,
+      "home_clutch_factor": 0.0,
+      "away_clutch_factor": 3.0,
+      "_clutch_backend_only": true
     }
   ],
-  "generated_at": "2026-12-02T07:41:13.252310",
-  "nfl_count": 0,
-  "nba_count": 16
+  "generated_at": "2026-12-03T07:41:14.459167",
+  "nfl_count": 1,
+  "nba_count": 7
 }
